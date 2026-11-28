@@ -1,66 +1,9 @@
 {
- "generated": "2026-11-27T19:46:10+00:00",
+ "generated": "2026-11-28T13:36:44+00:00",
  "master": {
   "paused": false
  },
  "boards": {
-  "ApolloMaths": {
-   "repo": "ApolloMaths",
-   "url": "https://github.com/stuartokin/ApolloMaths",
-   "updated": "2026-11-27T19:20:10Z",
-   "lastBy": "assistant",
-   "lastMessage": "2.89: GCSE complete - Higher content and every board",
-   "recent": {
-    "you": 10,
-    "assistant": 18,
-    "agent": 2,
-    "script": 0,
-    "of": 30
-   },
-   "version": "2.89",
-   "switch": {
-    "local": false,
-    "master": false
-   },
-   "jobs": [
-    {
-     "file": "exam-watch.yml",
-     "name": "Exam watch",
-     "what": "An AI agent checks the official exam pages and admissions news, updates key dates and drafts new practice questions. Its changes go live only if they load cleanly; otherwise they wait for a person.",
-     "ai": true,
-     "when": "On the 1st of every month at 06:00 UTC; every Monday from June to November at 06:00 UTC; on 15 February and 15 March at 06:00 UTC",
-     "lastRun": {
-      "date": "2026-11-23T17:03:12Z",
-      "outcome": "worked",
-      "event": "schedule",
-      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/45223355379"
-     },
-     "lastWorked": "2026-11-23T17:03:12Z"
-    }
-   ],
-   "state": "on"
-  },
-  "Starlane": {
-   "repo": "Starlane",
-   "url": "https://github.com/stuartokin/Starlane",
-   "updated": "2026-11-19T21:38:53Z",
-   "lastBy": "assistant",
-   "lastMessage": "Roadmap: Stuart's to-do list (banks, official packs, R6/R7)",
-   "recent": {
-    "you": 0,
-    "assistant": 30,
-    "agent": 0,
-    "script": 0,
-    "of": 30
-   },
-   "version": null,
-   "switch": {
-    "local": null,
-    "master": false
-   },
-   "jobs": [],
-   "state": "none"
-  },
   "quantum-observatory": {
    "repo": "quantum-observatory",
    "url": "https://github.com/stuartokin/quantum-observatory",
@@ -114,9 +57,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-11-27T10:56:21Z",
+   "updated": "2026-11-28T10:32:32Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-11-27, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-11-28, nightly)",
    "recent": {
     "you": 0,
     "assistant": 13,
@@ -137,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-11-27T10:55:18Z",
+      "date": "2026-11-28T10:30:49Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/45986138484"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46135526446"
      },
-     "lastWorked": "2026-11-27T10:55:18Z"
+     "lastWorked": "2026-11-28T10:30:49Z"
     }
    ],
    "state": "on"
@@ -316,20 +259,77 @@
    "jobs": [],
    "state": "none"
   },
+  "ApolloMaths": {
+   "repo": "ApolloMaths",
+   "url": "https://github.com/stuartokin/ApolloMaths",
+   "updated": "2026-11-27T22:35:36Z",
+   "lastBy": "assistant",
+   "lastMessage": "Docs: write-up of the key stages, SATs and GCSE work (2.83-2.90)",
+   "recent": {
+    "you": 6,
+    "assistant": 22,
+    "agent": 2,
+    "script": 0,
+    "of": 30
+   },
+   "version": "2.90",
+   "switch": {
+    "local": false,
+    "master": false
+   },
+   "jobs": [
+    {
+     "file": "exam-watch.yml",
+     "name": "Exam watch",
+     "what": "An AI agent checks the official exam pages and admissions news, updates key dates and drafts new practice questions. Its changes go live only if they load cleanly; otherwise they wait for a person.",
+     "ai": true,
+     "when": "On the 1st of every month at 06:00 UTC; every Monday from June to November at 06:00 UTC; on 15 February and 15 March at 06:00 UTC",
+     "lastRun": {
+      "date": "2026-11-23T17:03:12Z",
+      "outcome": "worked",
+      "event": "schedule",
+      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/45223355379"
+     },
+     "lastWorked": "2026-11-23T17:03:12Z"
+    }
+   ],
+   "state": "on"
+  },
+  "Starlane": {
+   "repo": "Starlane",
+   "url": "https://github.com/stuartokin/Starlane",
+   "updated": "2026-11-19T21:38:53Z",
+   "lastBy": "assistant",
+   "lastMessage": "Roadmap: Stuart's to-do list (banks, official packs, R6/R7)",
+   "recent": {
+    "you": 0,
+    "assistant": 30,
+    "agent": 0,
+    "script": 0,
+    "of": 30
+   },
+   "version": null,
+   "switch": {
+    "local": null,
+    "master": false
+   },
+   "jobs": [],
+   "state": "none"
+  },
   "RetroArcade": {
    "repo": "RetroArcade",
    "url": "https://github.com/stuartokin/RetroArcade",
-   "updated": "2026-11-26T22:14:05Z",
-   "lastBy": "script",
-   "lastMessage": "🤖 AI run 3 — Road Hopper grows up: a hopping frog, a living river and a lady frog to carry home",
+   "updated": "2026-11-27T21:12:25Z",
+   "lastBy": "assistant",
+   "lastMessage": "Wrap-up: roadmap after the 27 Nov session",
    "recent": {
     "you": 1,
-    "assistant": 5,
+    "assistant": 13,
     "agent": 1,
     "script": 3,
-    "of": 10
+    "of": 18
    },
-   "version": "1.2.1",
+   "version": "1.3.1",
    "switch": {
     "local": false,
     "master": false
@@ -342,15 +342,15 @@
      "ai": true,
      "when": "Every Sunday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-11-26T21:51:03Z",
-      "outcome": "worked",
+      "date": "2026-11-27T20:12:50Z",
+      "outcome": "failed",
       "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/45900912575"
+      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/46062065924"
      },
      "lastWorked": "2026-11-26T21:51:03Z"
     }
    ],
-   "state": "on"
+   "state": "failed"
   }
  }
 }
