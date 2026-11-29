@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:36:44+00:00",
+ "generated": "2026-11-29T13:47:05+00:00",
  "master": {
   "paused": false
  },
@@ -57,14 +57,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-11-28T10:32:32Z",
+   "updated": "2026-11-29T12:44:09Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-11-28, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-11-29, weekly)",
    "recent": {
     "you": 0,
-    "assistant": 13,
+    "assistant": 12,
     "agent": 0,
-    "script": 17,
+    "script": 18,
     "of": 30
    },
    "version": null,
@@ -80,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-11-28T10:30:49Z",
+      "date": "2026-11-29T12:40:44Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46135526446"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46263528271"
      },
-     "lastWorked": "2026-11-28T10:30:49Z"
+     "lastWorked": "2026-11-29T12:40:44Z"
     }
    ],
    "state": "on"
