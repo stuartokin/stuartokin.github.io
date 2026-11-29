@@ -299,3 +299,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
     then couldn't merge because two human pushes meanwhile had changed the same log and version files. Check the
     Actions tab first; better still, make the publish step rebuild onto the latest `main` (RetroArcade's
     `tools/evolve/onto-main.mjs`). (RetroArcade, 2026-11-27)
+97. **Release checks that measure the page can fail only on the real deploy.** A check run on real data on a slower
+    machine saw squeezed charts the local copy never drew. Make each check's failure message say why (sizes, what was
+    applied), make measurements not depend on animation frames, and let layout checks wait for the page to settle.
+    (energy-resilience, 2026-11-29)
+98. **A new scheduled workflow can simply not fire.** No run and no error: check the next morning that the scheduled
+    run exists, and start it by hand if not. (energy-resilience, 2026-11-29)
+99. **Measure performance before and after on the same machine** before claiming a speed-up, and say plainly what did
+    not improve (3D off: 34 s to 2 s without terrain; still about 30 s with it). (energy-resilience, 2026-11-29)
