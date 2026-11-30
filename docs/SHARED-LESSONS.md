@@ -310,3 +310,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 100. **Combine builds where it makes sense** (Stuart, 30 Nov 2026). When several planned releases are ready close
     together, build them on the branch, run the full checks once and push once; each keeps its own version and changelog
     entry. A push per release repeats the checks and the deploy each time. Push on its own only an urgent fix.
+101. **LinkedIn picture posts.** "Repost with your thoughts" can't carry pictures or video, and the post box hides
+    its picture button once a link preview is attached (the box opened from the profile page may have none). Start
+    from Home → Media, add the pictures, then paste the text; put other links in the first comment. Square
+    1600 × 1600 pictures with a caption band read well on phones. (ApolloMaths, 2026-11-30)
