@@ -307,3 +307,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
     run exists, and start it by hand if not. (energy-resilience, 2026-11-29)
 99. **Measure performance before and after on the same machine** before claiming a speed-up, and say plainly what did
     not improve (3D off: 34 s to 2 s without terrain; still about 30 s with it). (energy-resilience, 2026-11-29)
+100. **Combine builds where it makes sense** (Stuart, 30 Nov 2026). When several planned releases are ready close
+    together, build them on the branch, run the full checks once and push once; each keeps its own version and changelog
+    entry. A push per release repeats the checks and the deploy each time. Push on its own only an urgent fix.
