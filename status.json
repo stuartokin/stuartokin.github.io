@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:47:05+00:00",
+ "generated": "2026-11-30T16:12:31+00:00",
  "master": {
   "paused": false
  },
@@ -57,14 +57,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-11-29T12:44:09Z",
+   "updated": "2026-11-30T11:42:21Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-11-29, weekly)",
+   "lastMessage": "Refresh cyber data pack (2026-11-30, nightly)",
    "recent": {
     "you": 0,
-    "assistant": 12,
+    "assistant": 11,
     "agent": 0,
-    "script": 18,
+    "script": 19,
     "of": 30
    },
    "version": null,
@@ -80,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-11-29T12:40:44Z",
+      "date": "2026-11-30T11:41:17Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46263528271"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46411600845"
      },
-     "lastWorked": "2026-11-29T12:40:44Z"
+     "lastWorked": "2026-11-30T11:41:17Z"
     }
    ],
    "state": "on"
@@ -262,12 +262,12 @@
   "ApolloMaths": {
    "repo": "ApolloMaths",
    "url": "https://github.com/stuartokin/ApolloMaths",
-   "updated": "2026-11-27T22:35:36Z",
+   "updated": "2026-11-30T09:04:38Z",
    "lastBy": "assistant",
-   "lastMessage": "Docs: write-up of the key stages, SATs and GCSE work (2.83-2.90)",
+   "lastMessage": "Docs: LinkedIn post done (30 Nov), its pictures and the script that makes them; lesson 55",
    "recent": {
-    "you": 6,
-    "assistant": 22,
+    "you": 5,
+    "assistant": 23,
     "agent": 2,
     "script": 0,
     "of": 30
@@ -342,12 +342,11 @@
      "ai": true,
      "when": "Every Sunday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-11-27T20:12:50Z",
+      "date": "2026-11-29T14:15:38Z",
       "outcome": "failed",
-      "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/46062065924"
-     },
-     "lastWorked": "2026-11-26T21:51:03Z"
+      "event": "schedule",
+      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/46271842569"
+     }
     }
    ],
    "state": "failed"
