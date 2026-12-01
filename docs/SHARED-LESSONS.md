@@ -314,3 +314,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
     its picture button once a link preview is attached (the box opened from the profile page may have none). Start
     from Home → Media, add the pictures, then paste the text; put other links in the first comment. Square
     1600 × 1600 pictures with a caption band read well on phones. (ApolloMaths, 2026-11-30)
+102. **Build test fixtures from a real file.** A test written against an invented data shape passes while the code
+    reads the real file the wrong way round (a year → area file read as area → year said "10 of 10 areas … in wmid"
+    for three days). Copy a slice of the real file into the fixture, or assert on the real file. (energy-resilience, 2026-12-01)
+103. **Sticky headers inside a padded scroll box.** In Chrome, `position: sticky; top: 0` sticks below the box's
+    padding, so content shows through the gap above. Cover it with shadows in the window's colour, or offset `top`
+    by the padding. (energy-resilience, 2026-12-01)
+104. **Backups as branches.** In Claude's cloud sessions a git tag cannot be pushed at all (the proxy answers 403);
+    push `backup/YYYY-MM-DD-<what>` as a branch instead. (energy-resilience, 2026-12-01)
