@@ -322,3 +322,14 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
     by the padding. (energy-resilience, 2026-12-01)
 104. **Backups as branches.** In Claude's cloud sessions a git tag cannot be pushed at all (the proxy answers 403);
     push `backup/YYYY-MM-DD-<what>` as a branch instead. (energy-resilience, 2026-12-01)
+105. **Browser checks must test this build.** `server.kill()` on an `npx vite preview` child stops npx but leaves
+    vite running, so the next run's server can't take the port and the checks quietly test the old build. Start the
+    server in its own process group (`detached: true`, then `process.kill(-pid)`) and refuse a busy port before
+    starting. (energy-resilience, 2026-12-01)
+106. **On-demand code needs a retry and a local fallback.** A lazily loaded part (`React.lazy`) that fails to fetch once
+    (a dropped connection, or a sign-in gateway answering instead of the file) throws to the top-level error screen
+    and stops the whole app. Retry the import, then show a "couldn't load, try again" notice in that part only.
+    (energy-resilience, 2026-12-01)
+107. **A sign-in gateway can look like a failing feed.** Behind Cloudflare Access, a lapsed session turns any fetch into
+    the login page. When one file fails far more than its neighbours, compare where each is served from; name a
+    sign-in page as such. (energy-resilience, 2026-12-01)
