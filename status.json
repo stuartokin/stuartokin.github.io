@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:12:31+00:00",
+ "generated": "2026-12-01T23:11:00+00:00",
  "master": {
   "paused": false
  },
@@ -30,10 +30,10 @@
      "ai": true,
      "when": "Every Monday at 06:00 UTC",
      "lastRun": {
-      "date": "2026-11-23T17:16:28Z",
+      "date": "2026-11-30T18:15:24Z",
       "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/quantum-observatory/actions/runs/45225856948"
+      "url": "https://github.com/stuartokin/quantum-observatory/actions/runs/46482274218"
      },
      "lastWorked": "2026-11-09T15:01:58Z"
     },
@@ -57,9 +57,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-11-30T11:42:21Z",
+   "updated": "2026-12-01T19:25:20Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-11-30, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-01, nightly)",
    "recent": {
     "you": 0,
     "assistant": 11,
@@ -80,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-11-30T11:41:17Z",
+      "date": "2026-12-01T19:24:15Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46411600845"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46725908312"
      },
-     "lastWorked": "2026-11-30T11:41:17Z"
+     "lastWorked": "2026-12-01T19:24:15Z"
     }
    ],
    "state": "on"
@@ -93,17 +93,17 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-11-25T16:04:21Z",
-   "lastBy": "agent",
-   "lastMessage": "Publish the AI-enhanced version",
+   "updated": "2026-11-30T17:33:48Z",
+   "lastBy": "script",
+   "lastMessage": "Build index.html from src",
    "recent": {
-    "you": 13,
+    "you": 11,
     "assistant": 2,
-    "agent": 9,
-    "script": 6,
+    "agent": 10,
+    "script": 7,
     "of": 30
    },
-   "version": "13.4 · data revision 39",
+   "version": "13.4 · data revision 40",
    "switch": {
     "local": false,
     "master": false
@@ -116,12 +116,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-11-23T21:40:09Z",
+      "date": "2026-11-30T22:54:05Z",
       "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/45272005976"
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/46531587948"
      },
-     "lastWorked": "2026-11-23T16:03:32Z"
+     "lastWorked": "2026-11-30T16:59:32Z"
     },
     {
      "file": "deep-search.yml",
@@ -262,13 +262,13 @@
   "ApolloMaths": {
    "repo": "ApolloMaths",
    "url": "https://github.com/stuartokin/ApolloMaths",
-   "updated": "2026-11-30T09:04:38Z",
-   "lastBy": "assistant",
-   "lastMessage": "Docs: LinkedIn post done (30 Nov), its pictures and the script that makes them; lesson 55",
+   "updated": "2026-11-30T18:01:58Z",
+   "lastBy": "agent",
+   "lastMessage": "🤖 AI-maintained: exam watch update (#4)",
    "recent": {
-    "you": 5,
+    "you": 4,
     "assistant": 23,
-    "agent": 2,
+    "agent": 3,
     "script": 0,
     "of": 30
    },
@@ -285,12 +285,12 @@
      "ai": true,
      "when": "On the 1st of every month at 06:00 UTC; every Monday from June to November at 06:00 UTC; on 15 February and 15 March at 06:00 UTC",
      "lastRun": {
-      "date": "2026-11-23T17:03:12Z",
+      "date": "2026-11-30T18:00:05Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/45223355379"
+      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/46479466763"
      },
-     "lastWorked": "2026-11-23T17:03:12Z"
+     "lastWorked": "2026-11-30T18:00:05Z"
     }
    ],
    "state": "on"
