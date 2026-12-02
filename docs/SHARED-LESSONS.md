@@ -343,3 +343,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 110. **A status light must treat every failure word as a failure.** A feed that reported "Not connected" while the light
     only counted "Unavailable" left a data source missing for hours with the light green. Test the light with each
     status word the app uses. (energy-resilience, 2026-12-02)
+111. **A squash release from a branch can undo the bots' commits.** If you publish by committing the branch's whole tree
+   on top of `main` (`git commit-tree <tree> -p origin/main`), any file a scheduled workflow changed on `main` since the
+   branch was cut goes back to the old copy, with no conflict to warn you. Merge `origin/main` into the branch first, and
+   check before pushing that every file automatic commits changed is the same in the release (energy-resilience keeps a
+   `scripts/release-guard.mjs` for this). (energy-resilience, 2026-12-02)
