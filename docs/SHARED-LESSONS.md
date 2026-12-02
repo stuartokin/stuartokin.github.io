@@ -333,3 +333,13 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 107. **A sign-in gateway can look like a failing feed.** Behind Cloudflare Access, a lapsed session turns any fetch into
     the login page. When one file fails far more than its neighbours, compare where each is served from; name a
     sign-in page as such. (energy-resilience, 2026-12-01)
+108. **Time your CI from its logs before speeding it up.** List each step's minutes from the last few runs (the API's
+    job steps give start and end times). On energy-resilience half of every deploy was steps that hit their time limit
+    every time, so their results were never saved and they ran again next time. (energy-resilience, 2026-12-02)
+109. **Workflow chains need a stop flag and the kill switch.** When one workflow starts another (deploy → nightly data →
+    deploy), pass an input that stops the second from starting the first again, and check `automation.json` yourself:
+    the switch job lets `workflow_dispatch` through as "started by hand", which an automatic dispatch is not.
+    (energy-resilience, 2026-12-02)
+110. **A status light must treat every failure word as a failure.** A feed that reported "Not connected" while the light
+    only counted "Unavailable" left a data source missing for hours with the light green. Test the light with each
+    status word the app uses. (energy-resilience, 2026-12-02)
