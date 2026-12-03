@@ -197,6 +197,11 @@ agents · last change X" (M counts live cards without a custom `tag`).
 (below 1024px) toggle the section notes. The header sits at `z-index: 60` so the panel opens
 above the sticky toolbar.
 
+**Mouse wheel (carousel).** Over the carousel or its enlarged card, the wheel (or a trackpad swipe, up/down
+or sideways) turns the ring one card per notch: deltas add up to 50px, then one `stepBy`, at most one turn
+per 180 ms, and the sum resets after 300 ms of quiet. The page doesn't scroll meanwhile; Ctrl+wheel (zoom)
+is left to the browser. Tiles view is untouched.
+
 **Resize.** On touch devices, height-only changes under 160px (the address bar sliding in/out)
 are ignored — re-laying the page for those made the footer flicker on the Fold.
 
@@ -346,7 +351,7 @@ for a screen recording instead.
 | Cyber Attack Earth | cyber-attack-earth | live | `cae_cover_16x9.mp4` from ResearchGap repo | What Would Earth Look Like If You Could See the Cyber Attacks? |
 | GB Energy Map, repo energy-resilience (restricted: on the hub dimmed, "Access by request", since 2026-11-17; private repo, board opens with a key) | energy-resilience | live, tag "Live data" | Stuart's recording, pauses cut (76 s → 44 s) | AI vibe coding – "Oh, the ecstasy…oh the agony" |
 | The Shrinking Gap | ResearchGap | live | scripted recording (Play the century) | From Apprentices to AI agents – the importance of Human Connection |
-| Q-Day Research | qday-research | studies | `QDayDemo.mp4` + `QDayIntro.mp4` from its repo | I Built a Q-Day Clock. It Kept Speeding Up. |
+| Q-Day Research (links via `"url"` to `/Qday-Research/`: the repo name has capitals, and Pages addresses are case-sensitive) | qday-research | studies | `QDayDemo.mp4` + `QDayIntro.mp4` from its repo | I Built a Q-Day Clock. It Kept Speeding Up. |
 | Patch Pulse | PatchPulse | studies | scripted recording (chapters) | The Patch Wave isn't coming, it landed Tuesday |
 | AI Model Cortex | AI-Model-Cortex | studies | `Aimodelcortexdemo.mp4` from its repo | AI models — learn the basics, decide the ecosystem you need |
 | UK AI Landscape | uk-ai-landscape | studies | scripted recording | Mapping AI governance & standards |

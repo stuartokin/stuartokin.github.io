@@ -137,6 +137,23 @@ async function check(browser, URL, devName, dev) {
     await go(URL); await page.waitForTimeout(2000);
     T('front board remembered after reload', (await frontRepo()) === turned.repo, `${await frontRepo()} (expected ${turned.repo})`);
     await page.click('.navbtn[data-dir="-1"]'); await page.waitForTimeout(900);
+    // mouse wheel turns the ring one card per notch; a trackpad flurry turns it once, not many times
+    if (!touch) {
+      const idx = () => page.evaluate(() => window.HQ.frontIndex());
+      const sr = await page.evaluate(() => { const r = document.querySelector('.ostage').getBoundingClientRect(); return { x: r.left + 24, y: r.bottom - 24 }; });
+      await page.mouse.move(sr.x, sr.y);
+      const i0 = await idx(), y0 = await page.evaluate(() => scrollY);
+      await page.mouse.wheel(0, 100); await page.waitForTimeout(500);
+      const i1 = await idx();
+      await page.mouse.wheel(0, -100); await page.waitForTimeout(500);
+      const i2 = await idx();
+      await page.evaluate(({ x, y }) => { const t = document.elementFromPoint(x, y); for (let k = 0; k < 10; k++) t.dispatchEvent(new WheelEvent('wheel', { deltaY: 8, clientX: x, clientY: y, bubbles: true, cancelable: true })); }, sr);
+      await page.waitForTimeout(500);
+      const i3 = await idx(), y1 = await page.evaluate(() => scrollY), n = await page.evaluate(() => window.HQ.cards.length);
+      T('mouse wheel turns the ring', i1 === (i0 + 1) % n && i2 === i0, `${i0} → ${i1} → ${i2}`);
+      T('a trackpad swipe turns one card, page does not scroll', i3 === (i0 + 1) % n && y1 === y0, `${i0} → ${i3}, scrollY ${y0} → ${y1}`);
+      await page.click('.navbtn[data-dir="-1"]'); await page.waitForTimeout(900);
+    }
 
     // pause on (mouse) or tap (touch) the front card → enlarged panel
     const fr = await page.evaluate(() => { const r = window.HQ3D && HQ3D.ready ? HQ3D.frontRect() : document.querySelector('.card.ofront').getBoundingClientRect(); return { left: r.left, top: r.top, width: r.width, height: r.height }; });

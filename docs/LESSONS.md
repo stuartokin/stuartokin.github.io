@@ -108,6 +108,15 @@ also adds one gives an add/add conflict. Never `commit -a` after a merge without
 plain text sat in `boards.json`, which GitHub and the site both serve. Secrets go in GitHub secrets; check
 what the published files and the git history show, not just the page. (Security review, 20 Nov 2026.)
 
+**24. GitHub Pages addresses are case-sensitive.** The Q-Day card linked to `/qday-research/` but the repo
+is `Qday-Research`, so Open gave a 404 (reported 2026-12-03). The GitHub API doesn't care about case, so the
+"Updated" date and status dot kept working and hid it. The card now has an explicit `"url"`; its `"repo"` key
+stays lowercase so saved settings and `#qday-research` links still work. Any new card whose repo has capitals:
+spell `"repo"` exactly, or add `"url"`.
+
+**25. Software WebGL is slow on QHD/4K in the rig.** A test that sent wheel events 16 ms apart saw gaps of
+hundreds of ms there. Dispatch timing-sensitive bursts inside the page (`page.evaluate`) instead.
+
 ## Small but sticky
 
 - The title's ⓘ panel opened *behind* the sticky toolbar until the header got `z-index: 60`.

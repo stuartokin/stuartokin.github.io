@@ -537,7 +537,24 @@
   stage.addEventListener('keydown', e => {
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); stepBy(e.key === 'ArrowLeft' ? -1 : 1); }
   });
-  orbit.querySelectorAll('.navbtn').forEach(b => b.addEventListener('click', () => stepBy(+b.dataset.dir)));
+  /* Mouse wheel / trackpad turns the ring one card per notch. Trackpads send many small
+     deltas, so they add up to a notch first; a short pause between turns stops one flick
+     from spinning the whole ring. Ctrl+wheel (browser zoom) is left alone. */
+  let wheelAcc = 0, wheelAt = 0, wheelIdle;
+  addEventListener('wheel', e => {
+    if (view !== 'carousel' || e.ctrlKey) return;
+    const t = e.target; if (!(t instanceof Element) || !(stage.contains(t) || t.closest('.card.ofloat'))) return;
+    e.preventDefault();
+    const px = e.deltaMode === 1 ? 40 : e.deltaMode === 2 ? 800 : 1;
+    const d = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * px;
+    wheelAcc += d;
+    clearTimeout(wheelIdle); wheelIdle = setTimeout(() => { wheelAcc = 0; }, 300);
+    const now = performance.now();
+    if (Math.abs(wheelAcc) >= 50 && now - wheelAt > 180) {
+      stepBy(wheelAcc > 0 ? 1 : -1); wheelAcc = 0; wheelAt = now;
+    }
+  }, { passive: false });
+  orbit.querySelectorAll('.navbtn').forEach(b =>b.addEventListener('click', () => stepBy(+b.dataset.dir)));
   orbit.querySelector('.odots').addEventListener('click', e => { const d = e.target.closest('.odot'); if (d) turnTo(+d.dataset.i); });
   /* On phones and Folds the browser's address bar slides in and out as you scroll, which
      changes only the window height. Re-laying the page for that made the footer jump, so

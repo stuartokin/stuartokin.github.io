@@ -352,3 +352,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    change, so a new setting would have waited a week. Reuse only when the stored method and settings match today's.
    Also: a free API's daily download limit counts every attempt, including test runs; plan releases that need fresh
    data around it. (energy-resilience, 2026-12-03)
+113. **GitHub Pages addresses are case-sensitive; the GitHub API isn't.** The hub linked to `/qday-research/` for the
+   repo `Qday-Research`: Open gave a 404 while the API-driven "Updated" date kept working and hid it. Link to a board
+   with its repo name spelt exactly. (stuartokin.github.io, 2026-12-03)

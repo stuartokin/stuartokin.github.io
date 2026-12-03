@@ -2,6 +2,13 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-03a — Mouse wheel turns the carousel; Q-Day link fixed
+- **Mouse wheel / trackpad** over the carousel turns the ring one card per notch (a trackpad swipe turns one card,
+  not many). The page no longer scrolls under it; Ctrl+wheel still zooms. Tiles unchanged.
+- **Q-Day Research Open gave a 404**: the card linked to `/qday-research/`, but the repo is `Qday-Research` and
+  GitHub Pages addresses are case-sensitive. It now links to `https://horizonqltd.com/Qday-Research/`.
+- Rig: 2 new wheel checks on every mouse device; 368 passed.
+
 ## 2026-11-27 — Apollo's Maths Missions card refreshed
 - New silent, captioned **What's new** demo of ApolloMaths 2.89 (Year 1 to GCSE, SATs, times-tables check, the
   senior look, Customise) as the card's first video, with Stuart's trailer kept second. New still and hover preview

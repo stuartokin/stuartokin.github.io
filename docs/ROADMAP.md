@@ -1,6 +1,6 @@
 # Roadmap
 
-Status as of version **2026-11-15a**. Move items between sections as they change; date decisions.
+Status as of version **2026-12-03a**. Move items between sections as they change; date decisions.
 
 ## Open — needs Stuart
 - **Hidden cards (since 20 Nov 2026):** if you want one again, it goes in the `HUB_HIDDEN_CARDS` GitHub secret
@@ -71,6 +71,8 @@ Status as of version **2026-11-15a**. Move items between sections as they change
   refreshed with one command.
 
 ## Decided / done (don't reopen without a reason)
+- 2026-12-03: Mouse wheel / trackpad turns the carousel, one card per notch. Q-Day Research card's Open fixed
+  (linked to lowercase `/qday-research/`, repo is `Qday-Research`).
 - 2026-11-20: Hidden cards live only in the `HUB_HIDDEN_CARDS` secret, never in the public `boards.json`
   (security review; Stuart approved the fixes "without affecting UI, function or features"). Backup branch
   `backup/2026-11-20-security` (tags can't be pushed from cloud sessions).
