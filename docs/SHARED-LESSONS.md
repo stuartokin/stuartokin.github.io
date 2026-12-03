@@ -361,3 +361,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 115. **A test that compares old and new pages must hold changing data still.** Once an automated run writes new data,
    "the new page reads like the old" fails for the right reason. Feed the new page the original data for the
    comparison, and test the live data in a separate pass. (Qday-Research, 2026-12-03)
+113. **A bulk tidy of wording needs a list of what must stay visible.** Folding method notes behind an ⓘ by script hid
+   lines the project's rules require on screen ("operator is not always owner", the AI label). Give the script a list
+   of protected phrases (ranking, AI, ownership, registers, security) and add a test that none of them is ever inside a
+   fold. Move text, never delete it. (energy-resilience, 2026-12-03)
