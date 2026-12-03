@@ -365,3 +365,15 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    lines the project's rules require on screen ("operator is not always owner", the AI label). Give the script a list
    of protected phrases (ranking, AI, ownership, registers, security) and add a test that none of them is ever inside a
    fold. Move text, never delete it. (energy-resilience, 2026-12-03)
+
+116. **Store an AI's judgement, not just its effect.** If an AI says a quote supports "only part" of a claim and you
+   only write the resulting status, the next automatic re-check recomputes the status and quietly upgrades it.
+   Keep the judgement as its own field and make every re-check honour it. (Qday-Research, 2026-12-03)
+117. **"No answer" is not "nothing found".** When an AI is asked about several items at once and leaves one out,
+   don't act on that item (e.g. remove it); leave it for next time. (Qday-Research, 2026-12-03)
+118. **Paid results and failing tests.** If a run's tests fail after spending on AI, still record the cost and keep
+   the data as a workflow artifact, so a test bug doesn't silently throw paid work away. And pull before the bot
+   pushes, in case code was pushed during the run. (Qday-Research, 2026-12-03)
+119. **Test the page with the data removed.** When content can be withdrawn automatically, run the page with every
+   removable item gone: charts that assume "at least two points" or point into lists by position break.
+   (Qday-Research, 2026-12-03)
