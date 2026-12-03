@@ -355,3 +355,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 113. **GitHub Pages addresses are case-sensitive; the GitHub API isn't.** The hub linked to `/qday-research/` for the
    repo `Qday-Research`: Open gave a 404 while the API-driven "Updated" date kept working and hid it. Link to a board
    with its repo name spelt exactly. (stuartokin.github.io, 2026-12-03)
+114. **arXiv's query API refuses GitHub Actions runners (HTTP 429); its RSS listing works.** Use
+   `rss.arxiv.org/rss/<categories>` with a strict keyword filter of your own. Also: when several feeds share a cap on
+   items, take from each in turn, or one busy feed crowds out the rest. (Qday-Research, 2026-12-03)
+115. **A test that compares old and new pages must hold changing data still.** Once an automated run writes new data,
+   "the new page reads like the old" fails for the right reason. Feed the new page the original data for the
+   comparison, and test the live data in a separate pass. (Qday-Research, 2026-12-03)
