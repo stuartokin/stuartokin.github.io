@@ -2,6 +2,15 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-03b — Q-Day upgrade notice
+- **Q-Day Research** card: badge "🔧 Upgrading" and a note that it is being rebuilt to update itself weekly from
+  sourced evidence and labelled AI opinion; the current version keeps working. **Quantum Observatory** card: badge
+  "Moving to Q-Day" and a note that it will be retired (so the header now says 2 maintained by agents).
+  Plan: `docs/PLAN-REBUILD.md` in Qday-Research. Take both off at switchover.
+- `"tag"` now works in any section (it only replaced "Live" before). The padlock before card notes is gone (no
+  card used one; it read as "locked").
+- Rig: custom badges show, every device; 377 passed.
+
 ## 2026-12-03a — Mouse wheel turns the carousel; Q-Day link fixed
 - **Mouse wheel / trackpad** over the carousel turns the ring one card per notch (a trackpad swipe turns one card,
   not many). The page no longer scrolls under it; Ctrl+wheel still zooms. Tiles unchanged.

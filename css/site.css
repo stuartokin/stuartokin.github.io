@@ -553,7 +553,6 @@ dialog.player::backdrop { background: rgb(3 5 10 / 0.82); backdrop-filter: blur(
   border: 1px dashed color-mix(in oklab, var(--amber) 55%, var(--hairline));
   color: var(--ink); font-size: 0.8em; line-height: 1.45;
 }
-.card .note::before { content: "🔒 "; }
 .card .note + .go { margin-top: 0.9em; }
 /* LinkedIn article link: a small badge on the picture, top right. */
 .card .article {

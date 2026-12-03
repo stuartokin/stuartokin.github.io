@@ -109,8 +109,9 @@ before first paint, so nothing flashes.
       "title": "Energy Resilience",
       "media": "energy-resilience",        // media/<media>.jpg and media/<media>-preview.mp4
       "topic": "Energy · resilience",      // small caps label next to the tag
-      "tag": "Live data",                  // optional: replaces the "Live" badge text; such
-                                           //   cards are NOT counted as "maintained by agents"
+      "tag": "Live data",                  // optional: replaces the section badge text (any section,
+                                           //   since 2026-12-03b); live cards with a tag are NOT
+                                           //   counted as "maintained by agents"
       "lead": true,                        // optional: accent border (Quantum Observatory)
       "go": "Play",                        // optional: button text instead of "Open"
       "fallback": "2026-11-12",            // date shown if GitHub can't be reached
@@ -118,7 +119,8 @@ before first paint, so nothing flashes.
                                            // one or more → tabs in the player; media/<media>.mp4
       "article": { "title": "…", "url": "https://www.linkedin.com/pulse/…" },   // optional
       "desc": "One or two sentences.",
-      "note": "…",                          // optional: dashed callout on the card
+      "note": "…",                          // optional: dashed amber callout on the card (no icon since
+                                            //   2026-12-03b; not drawn on the 3D face, shown when enlarged)
       "about": "Long description …",        // optional: shown under the video in the player
       // NO "hidden": true here: boards.json is public. Hidden cards go in the HUB_HIDDEN_CARDS secret (§14d);
       // build.py and seal.py refuse a hidden card in this file.

@@ -13,6 +13,7 @@ Output   index.html        at the repo root — the file GitHub Pages serves
 css/ and js/ are not generated: edit them directly.
 Standard library only, so it runs anywhere Python 3.8+ does.
 """
+import re
 import urllib.parse
 import datetime, html, json, pathlib, sys
 
@@ -75,7 +76,7 @@ def card(b, boards, base, status=None):
         t, u = b["article"]["title"], b["article"]["url"]
         art = (f'          <a class="article" href="{e(u)}" target="_blank" rel="noopener" '
                f'title="Read my LinkedIn article: {e(t)}" aria-label="Read the LinkedIn article: {e(t)}">{LI_ICON}<span>Article</span></a>\n')
-    tag = TAG[b["sec"]].replace(">Live<", ">" + b["tag"] + "<") if b.get("tag") else TAG[b["sec"]]
+    tag = re.sub(r">[^<]*<", ">" + e(b["tag"]) + "<", TAG[b["sec"]], count=1) if b.get("tag") else TAG[b["sec"]]
     href = b.get("url") or f"{base}{b['repo']}/"
     lock = (f'\n            <span class="lockbadge" aria-hidden="true">🔒 {"Sign in · by invitation" if rs.get("signin") else "Access by request"}</span>' if rs else "")
     req = ""

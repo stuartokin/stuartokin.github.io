@@ -22,6 +22,8 @@
     {
       "sec": "live",
       "repo": "quantum-observatory",
+      "tag": "Moving to Q-Day",
+      "note": "Its Q-Day work is moving into Q-Day Research, which will carry on with weekly agents. This board will then be retired.",
       "title": "Quantum Observatory",
       "media": "quantum-observatory",
       "topic": "Quantum · cryptography",
@@ -145,6 +147,8 @@
       "sec": "studies",
       "repo": "qday-research",
       "url": "https://horizonqltd.com/Qday-Research/",
+      "tag": "🔧 Upgrading",
+      "note": "Being rebuilt to update itself every week from sourced evidence and clearly labelled AI opinion. The current version keeps working meanwhile.",
       "title": "Q-Day Research",
       "media": "qday-research",
       "topic": "Quantum · cryptography",

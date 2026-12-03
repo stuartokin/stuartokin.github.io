@@ -97,6 +97,10 @@ async function check(browser, URL, devName, dev) {
     const hrefs = await page.$$eval('.card[data-repo] a.body', as => as.map(a => [a.closest('.card').dataset.repo, a.href]));
     const bad = hrefs.filter(([repo, href]) => { const b = boards.find(x => x.repo === repo); return !b || href !== (b.url || `${BASE}${b.repo}/`); });
     T('card links', bad.length === 0, bad.map(x => x.join(' → ')).join('; '));
+    // a card's own "tag" replaces its section badge, in any section (Q-Day "Upgrading", 2026-12-03)
+    const tags = await page.$$eval('.card[data-repo] .meta > span:first-child', ss => ss.map(x => [x.closest('.card').dataset.repo, x.textContent.trim()]));
+    const badTag = boards.filter(b => b.tag).filter(b => { const t = tags.find(([r]) => r === b.repo); return t && t[1] !== b.tag; });
+    T('custom badges show', badTag.length === 0, badTag.map(b => b.repo).join(', '));
 
     // --- info panel opens above the toolbar ---
     await page.click('#hinfoBtn'); await page.waitForTimeout(200);

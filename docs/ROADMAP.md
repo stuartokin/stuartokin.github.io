@@ -3,6 +3,9 @@
 Status as of version **2026-12-03a**. Move items between sections as they change; date decisions.
 
 ## Open — needs Stuart
+- **Q-Day rebuild (from 2026-12-03):** Q-Day Research absorbs the Quantum Observatory and updates itself weekly
+  (plan: `docs/PLAN-REBUILD.md` in Qday-Research). At switchover: remove the Q-Day card's `tag`/`note`, make it the
+  lead card, remove or redirect the Quantum Observatory card. Needs OpenAI and Anthropic keys in Qday-Research secrets.
 - **Hidden cards (since 20 Nov 2026):** if you want one again, it goes in the `HUB_HIDDEN_CARDS` GitHub secret
   (KNOWLEDGE-BASE §14d), not boards.json. Use a long random `HUB_UNLOCK_KEY` and change it after sharing a `#key=` link.
 
