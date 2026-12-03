@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:11:00+00:00",
+ "generated": "2026-12-03T04:20:25+00:00",
  "master": {
   "paused": false
  },
@@ -57,14 +57,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-01T19:25:20Z",
+   "updated": "2026-12-03T00:35:34Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-01, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-03, nightly)",
    "recent": {
     "you": 0,
-    "assistant": 11,
+    "assistant": 10,
     "agent": 0,
-    "script": 19,
+    "script": 20,
     "of": 30
    },
    "version": null,
@@ -80,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-01T19:24:15Z",
+      "date": "2026-12-03T00:34:29Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/46725908312"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47004388427"
      },
-     "lastWorked": "2026-12-01T19:24:15Z"
+     "lastWorked": "2026-12-03T00:34:29Z"
     }
    ],
    "state": "on"
@@ -262,13 +262,13 @@
   "ApolloMaths": {
    "repo": "ApolloMaths",
    "url": "https://github.com/stuartokin/ApolloMaths",
-   "updated": "2026-11-30T18:01:58Z",
+   "updated": "2026-12-02T00:58:16Z",
    "lastBy": "agent",
-   "lastMessage": "🤖 AI-maintained: exam watch update (#4)",
+   "lastMessage": "🤖 AI-maintained: exam watch update (#5)",
    "recent": {
-    "you": 4,
+    "you": 3,
     "assistant": 23,
-    "agent": 3,
+    "agent": 4,
     "script": 0,
     "of": 30
    },
@@ -285,12 +285,12 @@
      "ai": true,
      "when": "On the 1st of every month at 06:00 UTC; every Monday from June to November at 06:00 UTC; on 15 February and 15 March at 06:00 UTC",
      "lastRun": {
-      "date": "2026-11-30T18:00:05Z",
+      "date": "2026-12-02T00:56:44Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/46479466763"
+      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/46783151158"
      },
-     "lastWorked": "2026-11-30T18:00:05Z"
+     "lastWorked": "2026-12-02T00:56:44Z"
     }
    ],
    "state": "on"
