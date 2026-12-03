@@ -348,3 +348,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    branch was cut goes back to the old copy, with no conflict to warn you. Merge `origin/main` into the branch first, and
    check before pushing that every file automatic commits changed is the same in the release (energy-resilience keeps a
    `scripts/release-guard.mjs` for this). (energy-resilience, 2026-12-02)
+112. **A cached build must record what it was built with.** A weekly file reused "if under 6 days old" ignored a rule
+   change, so a new setting would have waited a week. Reuse only when the stored method and settings match today's.
+   Also: a free API's daily download limit counts every attempt, including test runs; plan releases that need fresh
+   data around it. (energy-resilience, 2026-12-03)
