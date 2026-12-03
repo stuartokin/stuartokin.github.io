@@ -377,3 +377,12 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 119. **Test the page with the data removed.** When content can be withdrawn automatically, run the page with every
    removable item gone: charts that assume "at least two points" or point into lists by position break.
    (Qday-Research, 2026-12-03)
+120. **Trial a paid AI job on a few items first.** Measure the cost per item on a small budget before a full pass:
+   web search made Readiness cost about twice the estimate, which changed a monthly refresh into a quarterly one.
+   (Qday-Research, 2026-12-03)
+121. **Web-search quotes are often paraphrases.** When an AI with web search gives "a quote", have the script read
+   the page itself; if the words are not there, a cheap second call that looks for the exact words on the page the
+   script already read recovers most of them. (Qday-Research, 2026-12-03)
+122. **Run free modes against real feeds before publishing.** A no-cost "collect" run showed the official
+   vulnerability feed gives ~50 serious crypto records a week, too many for a curated chart, before anything went
+   live. (Qday-Research, 2026-12-03)
