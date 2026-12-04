@@ -421,3 +421,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    `window.name` is undefined; guard with `typeof name`. (Qday-Research, 2026-12-04)
 134. **A stylesheet loaded later beats an earlier media query.** Put responsive overrides in the later file inside the
    same media range, or the small-screen rule is lost. (Qday-Research, 2026-12-04)
+135. **Test a shared helper in every container it serves.** A tooltip helper written for one kind of chart box threw
+   on another, so a whole layer of charts had no tooltips and no test noticed (none hovered). Add a check that
+   actually opens or hovers each kind. (Qday-Research, 2026-12-04)
+136. **Once a page is redesigned, compare content as a set.** A word-for-word comparison with the old page breaks as
+   soon as a block moves tab; check instead that every piece of the old text is still somewhere on the new page.
+   (Qday-Research, 2026-12-04)
