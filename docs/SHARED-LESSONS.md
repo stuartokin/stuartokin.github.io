@@ -402,3 +402,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    width, and have the page test check every `<text>` box sits inside the SVG on each device. (Qday-Research, 2026-12-04)
 127. **Grep for a class name before using it.** A new footer class (`.vfoot`) was already used by another panel and
    would have overwritten it. (Qday-Research, 2026-12-04)
+128. **No chart may type in "now".** Axes ending at a fixed year and a "now" line at a typed year go stale without
+   anyone noticing. Work out today from the date and any forecast band from its data, and have the page test check
+   every dated chart reaches the current year. (Qday-Research, 2026-12-04)
+129. **When a test compares the new page with the old, mark what is new on purpose.** A weekly run that found real new
+   records failed its own "reads the same as live" test and published nothing. Give new-evidence blocks a class the
+   comparison skips. (Qday-Research, 2026-12-04)
