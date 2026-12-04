@@ -434,3 +434,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 138. **A page's own guided tour beats a screen recording.** Built in (tabs, a highlight ring, captions, the
    browser's voice), it reads live numbers and never goes stale; record it silently with Playwright for a card
    preview. (Qday-Research, 2026-12-04)
+139. **Tests on paid runs: "at least", not "exactly", for anything data can add.** A check that expected exactly
+     two charts blocked a paid AI run from publishing once real data added two more (Q-Day Research, 4 Dec 2026).
+     Keep a failed run's data as an artifact so it isn't paid for twice.
+140. **Clean AI-written text once, where it enters the page.** When hand-written data is printed raw in many
+     places, strip markup from AI-added rows on load rather than escaping each place, and test with a row full of tags.
