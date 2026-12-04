@@ -453,3 +453,5 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      peer-reviewed work and demonstrations above preprints (Q-Day Research, 4 Dec 2026).
 146. **AI scores of named companies go behind consent, with a right of reply.** Hide them until the reader accepts
      they are AI-managed and may be wrong, label every panel, and give the company a link to reply with a source.
+147. **A failed source check is not evidence against a claim.** Rate limits (429), server errors (5xx) and timeouts
+     should keep the last good result for a grace period, not withdraw the claim (Q-Day Research, 4 Dec 2026).
