@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:32:20+00:00",
+ "generated": "2026-12-04T13:18:19+00:00",
  "master": {
   "paused": false
  },
@@ -7,9 +7,9 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-04T11:31:58Z",
+   "updated": "2026-12-04T13:18:12Z",
    "lastBy": "assistant",
-   "lastMessage": "Switchover: the rebuild is now the main page (version 5.0.0)",
+   "lastMessage": "Version 5.3.0: guided demo in the page, with the browser's voice",
    "recent": {
     "you": 0,
     "assistant": 20,

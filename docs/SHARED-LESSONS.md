@@ -427,3 +427,10 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 136. **Once a page is redesigned, compare content as a set.** A word-for-word comparison with the old page breaks as
    soon as a block moves tab; check instead that every piece of the old text is still somewhere on the new page.
    (Qday-Research, 2026-12-04)
+137. **Test the returning visitor, not just the first visit.** Making a welcome card first-visit-only removed the
+   only call that started an opening animation, so returning visitors got an empty chart. When something is shown
+   "once", check what still starts everything else the second time; reload with the "seen" flag set in the tests.
+   (Qday-Research, 2026-12-04)
+138. **A page's own guided tour beats a screen recording.** Built in (tabs, a highlight ring, captions, the
+   browser's voice), it reads live numbers and never goes stale; record it silently with Playwright for a card
+   preview. (Qday-Research, 2026-12-04)

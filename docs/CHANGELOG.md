@@ -2,6 +2,10 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-04b — Q-Day guided demo
+- **Q-Day Research** card: the demo video and hover preview are now a silent recording of the guided demo that is
+  built into the page (Qday-Research 5.3.0), labelled "Guided demo". The intro video is unchanged.
+
 ## 2026-12-04a — Q-Day switchover
 - **Q-Day Research** is the lead card (Live section, badge "Updated weekly", new description); its "🔧 Upgrading"
   badge and note are gone. The rebuilt page is now its main page (Qday-Research version 5.0.0).
