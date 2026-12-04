@@ -408,3 +408,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 129. **When a test compares the new page with the old, mark what is new on purpose.** A weekly run that found real new
    records failed its own "reads the same as live" test and published nothing. Give new-evidence blocks a class the
    comparison skips. (Qday-Research, 2026-12-04)
+130. **Fixed-size SVG charts need a cap on big screens.** A chart drawn at 540 wide and set to `width:100%` is shown
+   at nearly three times size on a 1908px window. Cap `max-width`/`max-height`, or draw at the shown width.
+   (Qday-Research, 2026-12-04)
+131. **Side-by-side without moving elements:** `display:grid` with `grid-auto-flow: dense` and a column for each of the
+   two blocks keeps the DOM (and any read-in-order test) unchanged. (Qday-Research, 2026-12-04)
