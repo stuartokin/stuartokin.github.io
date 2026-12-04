@@ -443,3 +443,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      and users think it has gone (Q-Day Research, 4 Dec 2026). Test that the key's bottom is above the chart's top.
 142. **Hide a data layer that is mostly withdrawn.** A layer with two of seven points left looks broken; offer it only
      once enough points have checked sources, and let the weekly run look for the rest.
+143. **A full-screen overlay needs every ancestor free of transforms.** `position: fixed` inside a parent with any
+     transform (even an identity matrix left by an entrance animation) is fixed to that parent, not the window.
+     Remove the transform while the overlay is open (Q-Day Research, 4 Dec 2026).
+144. **Close overlays without `history.back()`.** It is asynchronous and can land after other navigation; replace the
+     overlay's history entry instead, and let the back button close it via `popstate`.
