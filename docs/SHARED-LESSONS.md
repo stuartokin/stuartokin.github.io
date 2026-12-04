@@ -439,3 +439,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      Keep a failed run's data as an artifact so it isn't paid for twice.
 140. **Clean AI-written text once, where it enters the page.** When hand-written data is printed raw in many
      places, strip markup from AI-added rows on load rather than escaping each place, and test with a row full of tags.
+141. **Put a chart's key and filters above it, not below.** On a short window a key under the chart is off screen
+     and users think it has gone (Q-Day Research, 4 Dec 2026). Test that the key's bottom is above the chart's top.
+142. **Hide a data layer that is mostly withdrawn.** A layer with two of seven points left looks broken; offer it only
+     once enough points have checked sources, and let the weekly run look for the rest.
