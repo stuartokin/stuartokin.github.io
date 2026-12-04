@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T04:20:25+00:00",
+ "generated": "2026-12-04T05:35:13+00:00",
  "master": {
   "paused": false
  },
@@ -57,9 +57,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-03T00:35:34Z",
+   "updated": "2026-12-04T03:15:52Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-03, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-04, nightly)",
    "recent": {
     "you": 0,
     "assistant": 10,
@@ -80,12 +80,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-03T00:34:29Z",
+      "date": "2026-12-04T03:14:48Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47004388427"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47257711992"
      },
-     "lastWorked": "2026-12-03T00:34:29Z"
+     "lastWorked": "2026-12-04T03:14:48Z"
     }
    ],
    "state": "on"
@@ -93,14 +93,14 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-11-30T17:33:48Z",
-   "lastBy": "script",
-   "lastMessage": "Build index.html from src",
+   "updated": "2026-12-03T05:42:05Z",
+   "lastBy": "agent",
+   "lastMessage": "Publish the AI-enhanced version",
    "recent": {
     "you": 11,
     "assistant": 2,
-    "agent": 10,
-    "script": 7,
+    "agent": 11,
+    "script": 6,
     "of": 30
    },
    "version": "13.4 · data revision 40",
@@ -144,12 +144,12 @@
      "ai": true,
      "when": "Every Wednesday at 05:23 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-11-26T21:47:58Z",
-      "outcome": "worked",
-      "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/45900574003"
+      "date": "2026-12-03T12:05:22Z",
+      "outcome": "skipped",
+      "event": "schedule",
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/47102169844"
      },
-     "lastWorked": "2026-11-26T21:47:58Z"
+     "lastWorked": "2026-12-03T05:18:45Z"
     }
    ],
    "state": "on"
@@ -157,23 +157,38 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-11-15T15:01:58Z",
-   "lastBy": "assistant",
-   "lastMessage": "Add working standard to CLAUDE.md; personal-capacity wording",
+   "updated": "2026-12-04T00:32:20Z",
+   "lastBy": "script",
+   "lastMessage": "Source check 2026-12-04 (deep): sources: 120 confirmed, 264 partial, 9 no quote yet, 71 removed",
    "recent": {
-    "you": 29,
-    "assistant": 1,
+    "you": 0,
+    "assistant": 19,
     "agent": 0,
-    "script": 0,
+    "script": 11,
     "of": 30
    },
    "version": null,
    "switch": {
-    "local": null,
+    "local": false,
     "master": false
    },
-   "jobs": [],
-   "state": "none"
+   "jobs": [
+    {
+     "file": "weekly.yml",
+     "name": "Weekly run",
+     "what": null,
+     "ai": true,
+     "when": "Every Monday at 05:17 UTC",
+     "lastRun": {
+      "date": "2026-12-04T00:18:14Z",
+      "outcome": "worked",
+      "event": "workflow_dispatch",
+      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/47235106738"
+     },
+     "lastWorked": "2026-12-04T00:18:14Z"
+    }
+   ],
+   "state": "on"
   },
   "PatchPulse": {
    "repo": "PatchPulse",
