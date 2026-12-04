@@ -2,6 +2,13 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-04a — Q-Day switchover
+- **Q-Day Research** is the lead card (Live section, badge "Updated weekly", new description); its "🔧 Upgrading"
+  badge and note are gone. The rebuilt page is now its main page (Qday-Research version 5.0.0).
+- **Quantum Observatory**: no longer the lead; badge "Retiring" and a note pointing to Q-Day. Removing the card,
+  replacing its page and archiving the repo wait on Stuart.
+- Rig: 377 passed.
+
 ## 2026-12-03b — Q-Day upgrade notice
 - **Q-Day Research** card: badge "🔧 Upgrading" and a note that it is being rebuilt to update itself weekly from
   sourced evidence and labelled AI opinion; the current version keeps working. **Quantum Observatory** card: badge

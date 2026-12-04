@@ -40,7 +40,7 @@
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/site.css?v=2026-12-03b" />
+    <link rel="stylesheet" href="css/site.css?v=2026-12-04a" />
   </head>
   <body class="view-tiles">
     <div class="fitbox">
@@ -58,7 +58,7 @@
             </div>
             <div class="hinfo__unlock" id="unlockBox"></div>
             <div class="hinfo__unlock" id="accessBox" hidden></div>
-            <p class="hinfo__ver">Page version 2026-12-03b</p>
+            <p class="hinfo__ver">Page version 2026-12-04a</p>
           </div>
         </div>
         <p class="standfirst">
@@ -102,7 +102,23 @@
         <h2>Live · maintained by agents and live data<button type="button" class="infobtn infobtn--sec" aria-expanded="false" aria-controls="note-live" title="About this section" aria-label="About Live · maintained by agents and live data"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="4.6" r="1" fill="currentColor"/><path d="M8 7v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></h2>
         <p class="section-note" id="note-live">These change week to week. Research agents or live data feeds keep them current; each board says what has and hasn't been reviewed.</p>
         <div class="grid">
-        <article class="card card--lead" data-repo="quantum-observatory" data-section="Live">
+        <article class="card card--lead" data-repo="qday-research" data-section="Live">
+          <button class="media" type="button" data-title="Q-Day Research" data-videos='[[&quot;Full demo&quot;, &quot;media/qday-research.mp4&quot;], [&quot;Intro&quot;, &quot;media/qday-intro.mp4&quot;]]' aria-label="Watch the Q-Day Research demo">
+            <img src="media/qday-research.jpg" alt="" loading="lazy" width="1280" height="720" />
+            <video muted loop playsinline preload="none" data-src="media/qday-research-preview.mp4"></video>
+            <span class="watch"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg><span class="wl">Watch demo</span></span>
+          </button>
+          <button class="stat" type="button" data-state="on" aria-haspopup="dialog" aria-label="Automated: automation and update details for Q-Day Research" title="Automation and updates"><i class="stat__dot" aria-hidden="true"></i><span class="stat__txt">Automated</span></button>
+          <a class="article" href="https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me" target="_blank" rel="noopener" title="Read my LinkedIn article: I Built a Q-Day Clock. It Kept Speeding Up." aria-label="Read the LinkedIn article: I Built a Q-Day Clock. It Kept Speeding Up."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.6 14H.9V5.3h2.7V14ZM2.2 4.1a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2ZM15 14h-2.7V9.8c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V14H6.6V5.3h2.6v1.2h.03c.36-.68 1.24-1.4 2.56-1.4 2.74 0 3.24 1.8 3.24 4.15V14Z"/></svg><span>Article</span></a>
+          <a class="body" href="https://horizonqltd.com/Qday-Research/">
+            <span class="meta"><span class="tag--live">Updated weekly</span> <span>Quantum · cryptography</span></span>
+            <span class="upd" data-fallback="2026-07-16"></span>
+            <h3>Q-Day Research</h3>
+            <span class="desc">When could a quantum computer break today&#x27;s encryption (RSA and elliptic-curve), and will defences be ready first? The Q-Day estimate against every major migration deadline, plus threats, vendor and sector readiness. Updated every week from checked sources and clearly labelled opinion from two AIs; every claim carries its source and date.</span>
+            <span class="go" data-open="Open ↗">Open ↗</span>
+          </a>
+        </article>
+        <article class="card" data-repo="quantum-observatory" data-section="Live">
           <button class="media" type="button" data-title="Quantum Observatory" data-videos='[[&quot;Walkthrough&quot;, &quot;media/quantum-observatory.mp4&quot;]]' aria-label="Watch the Quantum Observatory demo">
             <img src="media/quantum-observatory.jpg" alt="" loading="lazy" width="1280" height="720" />
             <video muted loop playsinline preload="none" data-src="media/quantum-observatory-preview.mp4"></video>
@@ -110,11 +126,11 @@
           </button>
           <button class="stat" type="button" data-state="paused" aria-haspopup="dialog" aria-label="Paused: automation and update details for Quantum Observatory" title="Automation and updates"><i class="stat__dot" aria-hidden="true"></i><span class="stat__txt">Paused</span></button>
           <a class="body" href="https://horizonqltd.com/quantum-observatory/">
-            <span class="meta"><span class="tag--live">Moving to Q-Day</span> <span>Quantum · cryptography</span></span>
+            <span class="meta"><span class="tag--live">Retiring</span> <span>Quantum · cryptography</span></span>
             <span class="upd" data-fallback="2026-11-10"></span>
             <h3>Quantum Observatory</h3>
             <span class="desc">How close quantum computing, sensing, communications and post-quantum cryptography are to being real, graded by evidence. Includes Q-Day: what a machine capable of breaking RSA still needs, every regulator&#x27;s migration deadline against it, and a Mosca self-assessment. Maintained by six research agents whose work is marked as unreviewed until a human reads it.</span>
-            <span class="note">Its Q-Day work is moving into Q-Day Research, which will carry on with weekly agents. This board will then be retired.</span>
+            <span class="note">Its Q-Day work now lives in Q-Day Research, above. This board is no longer updated and will be retired.</span>
             <span class="go" data-open="Open ↗">Open ↗</span>
           </a>
         </article>
@@ -175,23 +191,6 @@
         <h2>Studies<button type="button" class="infobtn infobtn--sec" aria-expanded="false" aria-controls="note-studies" title="About this section" aria-label="About Studies"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="4.6" r="1" fill="currentColor"/><path d="M8 7v5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></h2>
         <p class="section-note" id="note-studies">Point-in-time deep dives. Dated to when the evidence was last gathered.</p>
         <div class="grid">
-        <article class="card" data-repo="qday-research" data-section="Study">
-          <button class="media" type="button" data-title="Q-Day Research" data-videos='[[&quot;Full demo&quot;, &quot;media/qday-research.mp4&quot;], [&quot;Intro&quot;, &quot;media/qday-intro.mp4&quot;]]' aria-label="Watch the Q-Day Research demo">
-            <img src="media/qday-research.jpg" alt="" loading="lazy" width="1280" height="720" />
-            <video muted loop playsinline preload="none" data-src="media/qday-research-preview.mp4"></video>
-            <span class="watch"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg><span class="wl">Watch demo</span></span>
-          </button>
-          <button class="stat" type="button" data-state="none" aria-haspopup="dialog" aria-label="Manual: automation and update details for Q-Day Research" title="Automation and updates"><i class="stat__dot" aria-hidden="true"></i><span class="stat__txt">Manual</span></button>
-          <a class="article" href="https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me" target="_blank" rel="noopener" title="Read my LinkedIn article: I Built a Q-Day Clock. It Kept Speeding Up." aria-label="Read the LinkedIn article: I Built a Q-Day Clock. It Kept Speeding Up."><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.6 14H.9V5.3h2.7V14ZM2.2 4.1a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2ZM15 14h-2.7V9.8c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V14H6.6V5.3h2.6v1.2h.03c.36-.68 1.24-1.4 2.56-1.4 2.74 0 3.24 1.8 3.24 4.15V14Z"/></svg><span>Article</span></a>
-          <a class="body" href="https://horizonqltd.com/Qday-Research/">
-            <span class="meta"><span class="tag">🔧 Upgrading</span> <span>Quantum · cryptography</span></span>
-            <span class="upd" data-fallback="2026-07-16"></span>
-            <h3>Q-Day Research</h3>
-            <span class="desc">A planning app tracking the estimated arrival of a cryptographically relevant quantum computer against global post-quantum migration deadlines — how RSA and elliptic-curve cryptography would be broken, and what it would take. Built from verified public sources.</span>
-            <span class="note">Being rebuilt to update itself every week from sourced evidence and clearly labelled AI opinion. The current version keeps working meanwhile.</span>
-            <span class="go" data-open="Open ↗">Open ↗</span>
-          </a>
-        </article>
         <article class="card" data-repo="PatchPulse" data-section="Study">
           <button class="media" type="button" data-title="Patch Pulse" data-videos='[[&quot;Walkthrough&quot;, &quot;media/patch-pulse.mp4&quot;]]' aria-label="Watch the Patch Pulse demo">
             <img src="media/patch-pulse.jpg" alt="" loading="lazy" width="1280" height="720" />
@@ -364,7 +363,7 @@
     </dialog>
 
     <!-- unlock.js shows hidden cards to whoever holds the key, then starts site.js and the carousel -->
-    <script src="js/access.js?v=2026-12-03b" defer></script>
-    <script src="js/unlock.js?v=2026-12-03b" data-site="js/site.js?v=2026-12-03b" data-c3d="js/carousel3d.js?v=2026-12-03b"></script>
+    <script src="js/access.js?v=2026-12-04a" defer></script>
+    <script src="js/unlock.js?v=2026-12-04a" data-site="js/site.js?v=2026-12-04a" data-c3d="js/carousel3d.js?v=2026-12-04a"></script>
   </body>
 </html>

@@ -413,3 +413,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
    (Qday-Research, 2026-12-04)
 131. **Side-by-side without moving elements:** `display:grid` with `grid-auto-flow: dense` and a column for each of the
    two blocks keeps the DOM (and any read-in-order test) unchanged. (Qday-Research, 2026-12-04)
+132. **Switch a rebuild over by moving files and forwarding the old address.** `git mv` the preview to the root, make
+   the old preview path a small redirect that keeps the query and hash, and keep the old page at `/vN/` with an
+   "Archived" banner. Fix the archive's asset paths with `../`, not `<base>`, which breaks its `#` links.
+   (Qday-Research, 2026-12-04)
+133. **Top-level `let`/`const` in a classic script is shared but not on `window`.** Another script can use `name`, but
+   `window.name` is undefined; guard with `typeof name`. (Qday-Research, 2026-12-04)
+134. **A stylesheet loaded later beats an earlier media query.** Put responsive overrides in the later file inside the
+   same media range, or the small-screen rule is lost. (Qday-Research, 2026-12-04)

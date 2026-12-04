@@ -21,13 +21,38 @@
   "boards": [
     {
       "sec": "live",
+      "repo": "qday-research",
+      "url": "https://horizonqltd.com/Qday-Research/",
+      "tag": "Updated weekly",
+      "title": "Q-Day Research",
+      "media": "qday-research",
+      "topic": "Quantum · cryptography",
+      "fallback": "2026-07-16",
+      "videos": [
+        {
+          "label": "Full demo",
+          "media": "qday-research"
+        },
+        {
+          "label": "Intro",
+          "media": "qday-intro"
+        }
+      ],
+      "article": {
+        "title": "I Built a Q-Day Clock. It Kept Speeding Up.",
+        "url": "https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me"
+      },
+      "desc": "When could a quantum computer break today's encryption (RSA and elliptic-curve), and will defences be ready first? The Q-Day estimate against every major migration deadline, plus threats, vendor and sector readiness. Updated every week from checked sources and clearly labelled opinion from two AIs; every claim carries its source and date.",
+      "lead": true
+    },
+    {
+      "sec": "live",
       "repo": "quantum-observatory",
-      "tag": "Moving to Q-Day",
-      "note": "Its Q-Day work is moving into Q-Day Research, which will carry on with weekly agents. This board will then be retired.",
+      "tag": "Retiring",
+      "note": "Its Q-Day work now lives in Q-Day Research, above. This board is no longer updated and will be retired.",
       "title": "Quantum Observatory",
       "media": "quantum-observatory",
       "topic": "Quantum · cryptography",
-      "lead": true,
       "fallback": "2026-11-10",
       "videos": [
         {
@@ -142,32 +167,6 @@
           "what": "An AI coding agent (Claude Code) improves the experimental “AI-enhanced version” of the board. It can only change that version, never the main board."
         }
       ]
-    },
-    {
-      "sec": "studies",
-      "repo": "qday-research",
-      "url": "https://horizonqltd.com/Qday-Research/",
-      "tag": "🔧 Upgrading",
-      "note": "Being rebuilt to update itself every week from sourced evidence and clearly labelled AI opinion. The current version keeps working meanwhile.",
-      "title": "Q-Day Research",
-      "media": "qday-research",
-      "topic": "Quantum · cryptography",
-      "fallback": "2026-07-16",
-      "videos": [
-        {
-          "label": "Full demo",
-          "media": "qday-research"
-        },
-        {
-          "label": "Intro",
-          "media": "qday-intro"
-        }
-      ],
-      "article": {
-        "title": "I Built a Q-Day Clock. It Kept Speeding Up.",
-        "url": "https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me"
-      },
-      "desc": "A planning app tracking the estimated arrival of a cryptographically relevant quantum computer against global post-quantum migration deadlines — how RSA and elliptic-curve cryptography would be broken, and what it would take. Built from verified public sources."
     },
     {
       "sec": "studies",
