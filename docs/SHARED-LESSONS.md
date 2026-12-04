@@ -455,3 +455,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      they are AI-managed and may be wrong, label every panel, and give the company a link to reply with a source.
 147. **A failed source check is not evidence against a claim.** Rate limits (429), server errors (5xx) and timeouts
      should keep the last good result for a grace period, not withdraw the claim (Q-Day Research, 4 Dec 2026).
+148. **A workflow that commits to `main` will race your own releases.** Run `git pull --rebase origin main` just
+     before each push in the workflow, and give a job that starts another workflow `actions: write`, or it fails with
+     a 403 (energy-resilience, 4 Dec 2026).
+149. **A publisher may update an existing page rather than post a new one.** A watch that only looks for new links
+     misses decisions; read each page's own "Last updated" date as well (energy-resilience, 4 Dec 2026).
