@@ -386,3 +386,13 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 122. **Run free modes against real feeds before publishing.** A no-cost "collect" run showed the official
    vulnerability feed gives ~50 serious crypto records a week, too many for a curated chart, before anything went
    live. (Qday-Research, 2026-12-03)
+123. **GitHub's runners have no Excel library for Python.** `import openpyxl` failed in a probe; read .xlsx with the
+   standard library instead (it is a zip of XML: `xl/sharedStrings.xml`, `xl/worksheets/*.xml`). energy-resilience has
+   a small reader in `scripts/xlsx_rows.py`. Excel times arrive as fractions of a day: multiply by 86,400 for seconds.
+   (energy-resilience, 2026-12-04)
+124. **Tag pushes are refused from Claude's cloud sessions.** `git push origin <tag>` got HTTP 403 while branch pushes
+   worked. Record the backup commit (the SHA of main before the change) in the changelog and handover instead.
+   (energy-resilience, 2026-12-04)
+125. **Check a scenario's premise, not just its arithmetic.** A "whole gas network loses pressure" scenario had sourced
+   numbers (meters ÷ networks) but no credible cause. Base scenarios on real events at their real scale, and say why the
+   bigger case is not used. (energy-resilience, 2026-12-04)
