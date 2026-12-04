@@ -396,3 +396,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 125. **Check a scenario's premise, not just its arithmetic.** A "whole gas network loses pressure" scenario had sourced
    numbers (meters ÷ networks) but no credible cause. Base scenarios on real events at their real scale, and say why the
    bigger case is not used. (energy-resilience, 2026-12-04)
+126. **Draw SVG charts at the width they are shown, and test that every label fits.** A timeline sized from its card's
+   `clientWidth` (which includes padding) was drawn slightly too wide and squeezed; width guesses (characters × font
+   size) let labels run off the edge on the folded Fold. Measure text with `getBBox()`, size from the element's inner
+   width, and have the page test check every `<text>` box sits inside the SVG on each device. (Qday-Research, 2026-12-04)
+127. **Grep for a class name before using it.** A new footer class (`.vfoot`) was already used by another panel and
+   would have overwritten it. (Qday-Research, 2026-12-04)
