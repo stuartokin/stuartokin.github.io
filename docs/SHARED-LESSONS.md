@@ -448,3 +448,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      Remove the transform while the overlay is open (Q-Day Research, 4 Dec 2026).
 144. **Close overlays without `history.back()`.** It is asynchronous and can land after other navigation; replace the
      overlay's history entry instead, and let the back button close it via `popstate`.
+145. **Don't show more precision than the evidence has.** A date to the month that moves several times a day reads as
+     noise to an expert. Round to what the sources support (quarters for Q-Day), change on a fixed cadence, and weigh
+     peer-reviewed work and demonstrations above preprints (Q-Day Research, 4 Dec 2026).
+146. **AI scores of named companies go behind consent, with a right of reply.** Hide them until the reader accepts
+     they are AI-managed and may be wrong, label every panel, and give the company a link to reply with a source.
