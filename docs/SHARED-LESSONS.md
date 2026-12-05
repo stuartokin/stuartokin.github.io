@@ -480,3 +480,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      voice is "Ada Multilingual", which would not speak for a page; guessed fixes (pauses, resume, retries) did not help.
      The energy app's method works: rank Sonia/Libby first and Multilingual voices last, cancel, then queue every
      sentence at once; show the voice in use on screen and offer a Voice list (Qday-Research 5.9.5, 5 Dec 2026).
+156. **"Still loading" is not "did not load".** Start a loading value as `undefined`, not `null`, so the page says
+     "loading" and anything waiting for it keeps waiting; a slow load had been shown as a failure (energy-resilience
+     4.245.1, 5 Dec 2026).
