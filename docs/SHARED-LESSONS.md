@@ -460,3 +460,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      a 403 (energy-resilience, 4 Dec 2026).
 149. **A publisher may update an existing page rather than post a new one.** A watch that only looks for new links
      misses decisions; read each page's own "Last updated" date as well (energy-resilience, 4 Dec 2026).
+150. **Publishing kept data must not undo newer hand edits.** Restoring a failed run's whole `data/` folder put back an
+     older version number, so the live site showed the previous release. Keep main's copy of any file a person
+     changed since that run, and check the live version after every publish (Qday-Research, 5 Dec 2026).
+151. **Sweep window widths, not just named devices.** Layouts broke at 700–1199 px while the phone, tablet and laptop
+     checks all passed. Check several widths between phone and laptop for overflow and squeezed cards
+     (Qday-Research, 4 Dec 2026).
