@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:18:19+00:00",
+ "generated": "2026-12-05T13:45:39+00:00",
  "master": {
   "paused": false
  },
@@ -7,14 +7,14 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-04T13:18:12Z",
+   "updated": "2026-12-05T11:32:11Z",
    "lastBy": "assistant",
-   "lastMessage": "Version 5.3.0: guided demo in the page, with the browser's voice",
+   "lastMessage": "5.10.0: Your exposure: one live result beside the questions, animated timeline you can drag (the quick Mosca test), data",
    "recent": {
     "you": 0,
-    "assistant": 20,
+    "assistant": 22,
     "agent": 0,
-    "script": 10,
+    "script": 8,
     "of": 30
    },
    "version": null,
@@ -30,12 +30,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-12-04T08:52:13Z",
+      "date": "2026-12-04T22:57:49Z",
       "outcome": "worked",
       "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/47301304347"
+      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/47442729657"
      },
-     "lastWorked": "2026-12-04T08:52:13Z"
+     "lastWorked": "2026-12-04T22:57:49Z"
     }
    ],
    "state": "on"
@@ -93,14 +93,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-04T03:15:52Z",
+   "updated": "2026-12-05T10:48:15Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-04, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-05, nightly)",
    "recent": {
     "you": 0,
-    "assistant": 10,
+    "assistant": 9,
     "agent": 0,
-    "script": 20,
+    "script": 21,
     "of": 30
    },
    "version": null,
@@ -116,12 +116,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-04T03:14:48Z",
+      "date": "2026-12-05T10:46:58Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47257711992"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47511117724"
      },
-     "lastWorked": "2026-12-04T03:14:48Z"
+     "lastWorked": "2026-12-05T10:46:58Z"
     }
    ],
    "state": "on"
