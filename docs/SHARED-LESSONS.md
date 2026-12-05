@@ -483,3 +483,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 156. **"Still loading" is not "did not load".** Start a loading value as `undefined`, not `null`, so the page says
      "loading" and anything waiting for it keeps waiting; a slow load had been shown as a failure (energy-resilience
      4.245.1, 5 Dec 2026).
+157. **Ask what makes people stop and think, not what scores them.** A short self-check works best with concrete
+     scenarios, an honest "Don't know" (scored lowest) and one "Why we ask" line with its source; if answers are saved by
+     position, change the storage key when the questions change (Qday-Research 5.11.0, 5 Dec 2026).
