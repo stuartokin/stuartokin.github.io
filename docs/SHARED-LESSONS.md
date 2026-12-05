@@ -466,3 +466,13 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 151. **Sweep window widths, not just named devices.** Layouts broke at 700–1199 px while the phone, tablet and laptop
      checks all passed. Check several widths between phone and laptop for overflow and squeezed cards
      (Qday-Research, 4 Dec 2026).
+150. **Test the live site, not just the build.** A private site behind Cloudflare Access can be checked by a GitHub
+     workflow with a Cloudflare service token (Service Auth policy; the token's Client ID and Secret as GitHub secrets):
+     open every page or view, record "no data" messages and errors, keep screenshots. It found problems no local test
+     could: a publisher's changed units, broken symbols in a source file, charts hidden behind tabs (energy-resilience,
+     5 Dec 2026).
+151. **A deploy renames the site's files even without a version change.** Pages left open then fail to load parts;
+     reload once when the site answers but a file is gone, not only when the version number rises (energy-resilience,
+     5 Dec 2026).
+152. **Give a long-running check its own queue.** A short check started by each deploy cancelled a long sweep that shared
+     its concurrency group; separate groups and separate results branches (energy-resilience, 5 Dec 2026).
