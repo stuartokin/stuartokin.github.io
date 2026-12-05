@@ -476,3 +476,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      5 Dec 2026).
 154. **Give a long-running check its own queue.** A short check started by each deploy cancelled a long sweep that shared
      its concurrency group; separate groups and separate results branches (energy-resilience, 5 Dec 2026).
+155. **Browser speech: reuse what already works on Stuart's devices.** In Edge on Windows the first British "natural"
+     voice is "Ada Multilingual", which would not speak for a page; guessed fixes (pauses, resume, retries) did not help.
+     The energy app's method works: rank Sonia/Libby first and Multilingual voices last, cancel, then queue every
+     sentence at once; show the voice in use on screen and offer a Voice list (Qday-Research 5.9.5, 5 Dec 2026).
