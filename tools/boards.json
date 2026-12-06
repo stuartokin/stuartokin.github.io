@@ -47,35 +47,6 @@
     },
     {
       "sec": "live",
-      "repo": "quantum-observatory",
-      "tag": "Retiring",
-      "note": "Its Q-Day work now lives in Q-Day Research, above. This board is no longer updated and will be retired.",
-      "title": "Quantum Observatory",
-      "media": "quantum-observatory",
-      "topic": "Quantum · cryptography",
-      "fallback": "2026-11-10",
-      "videos": [
-        {
-          "label": "Walkthrough",
-          "media": "quantum-observatory"
-        }
-      ],
-      "desc": "How close quantum computing, sensing, communications and post-quantum cryptography are to being real, graded by evidence. Includes Q-Day: what a machine capable of breaking RSA still needs, every regulator's migration deadline against it, and a Mosca self-assessment. Maintained by six research agents whose work is marked as unreviewed until a human reads it.",
-      "automation": [
-        {
-          "workflow": "agents.yml",
-          "ai": true,
-          "what": "AI research agents look for new developments in quantum computing and post-quantum cryptography, check the sources and add them to the board. Everything they add is marked “not yet reviewed” until Stuart has read it."
-        },
-        {
-          "workflow": "steward.yml",
-          "ai": true,
-          "what": "An AI steward reads new issues and comments on the board’s GitHub page and acts on them. It only responds to Stuart."
-        }
-      ]
-    },
-    {
-      "sec": "live",
       "repo": "cyber-attack-earth",
       "title": "Cyber Attack Earth",
       "media": "cyber-attack-earth",

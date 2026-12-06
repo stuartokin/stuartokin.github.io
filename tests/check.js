@@ -221,12 +221,12 @@ async function check(browser, URL, devName, dev) {
     const shown = await page.$$eval('.card[data-repo]', cs => cs.map(c => [c.dataset.repo, c.querySelector('.stat').dataset.state]));
     const wrong = shown.filter(([r, s]) => expectState[r] && expectState[r] !== s);
     T('status dots match status.json', wrong.length === 0, wrong.map(x => x.join('=')).join(', '));
-    const tile = await page.$('.group:not([hidden]) .card[data-repo="quantum-observatory"] > .stat');
+    const tile = await page.$('.group:not([hidden]) .card[data-repo="qday-research"] > .stat');
     if (tile) {
       await tile.scrollIntoViewIfNeeded(); const tb = await tile.boundingBox();
       await tap(tb.x + tb.width / 2, tb.y + tb.height / 2, touch ? 6 : 0); await page.waitForTimeout(600);
-      const sd = await page.evaluate(() => { const d = document.getElementById('statDlg'), r = d.getBoundingClientRect(); return { open: d.open, inView: r.left >= -1 && r.right <= innerWidth + 1 && r.top >= -1 && r.bottom <= innerHeight + 1, paused: d.textContent.includes('Paused'), side: document.documentElement.scrollWidth - innerWidth, url: location.href }; });
-      T('status panel opens from a tile, on screen', sd.open && sd.inView && sd.paused && sd.side <= 0 && sd.url === URL, JSON.stringify(sd));
+      const sd = await page.evaluate(() => { const d = document.getElementById('statDlg'), r = d.getBoundingClientRect(); return { open: d.open, inView: r.left >= -1 && r.right <= innerWidth + 1 && r.top >= -1 && r.bottom <= innerHeight + 1, named: /Q-Day/.test(d.textContent), side: document.documentElement.scrollWidth - innerWidth, url: location.href }; });
+      T('status panel opens from a tile, on screen', sd.open && sd.inView && sd.named && sd.side <= 0 && sd.url === URL, JSON.stringify(sd));
       await shoot('status-tiles');
       await page.keyboard.press('Escape'); await page.waitForTimeout(300);
       T('status panel closes with Escape', await page.evaluate(() => !document.getElementById('statDlg').open));

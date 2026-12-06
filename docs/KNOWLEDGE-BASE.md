@@ -489,7 +489,7 @@ Stuart uploads.
 | Repo | Automatic workflows | AI? |
 |---|---|---|
 | cyber-attack-earth | `update-cyber-data.yml` nightly 03:20 UTC | no |
-| quantum-observatory | `agents.yml` Mondays 06:00; `steward.yml` on issues/comments (owner only) | yes |
+| quantum-observatory | retired 6 Dec 2026: card removed, every workflow disabled in GitHub (site stays online) | — |
 | ResearchGap | `data-agents.yml` Mon, `ui-agent.yml` Wed, `deep-search.yml` 1 Jan/1 Jul | yes |
 | ApolloMaths | `exam-watch.yml` monthly + Mondays Jun–Nov + mid-Feb/Mar | yes |
 | energy-resilience | `deploy.yml` Mondays 03:17 (refresh), plus deploy on push | no |

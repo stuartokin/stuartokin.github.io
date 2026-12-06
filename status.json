@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:57:10+00:00",
+ "generated": "2026-12-06T14:00:37+00:00",
  "master": {
   "paused": false
  },
@@ -39,56 +39,6 @@
     }
    ],
    "state": "on"
-  },
-  "quantum-observatory": {
-   "repo": "quantum-observatory",
-   "url": "https://github.com/stuartokin/quantum-observatory",
-   "updated": "2026-11-15T15:01:44Z",
-   "lastBy": "assistant",
-   "lastMessage": "Add working standard to CLAUDE.md; personal-capacity wording",
-   "recent": {
-    "you": 0,
-    "assistant": 2,
-    "agent": 28,
-    "script": 0,
-    "of": 30
-   },
-   "version": "0.59.1",
-   "switch": {
-    "local": true,
-    "master": false
-   },
-   "jobs": [
-    {
-     "file": "agents.yml",
-     "name": "Agents",
-     "what": "AI research agents look for new developments in quantum computing and post-quantum cryptography, check the sources and add them to the board. Everything they add is marked “not yet reviewed” until Stuart has read it.",
-     "ai": true,
-     "when": "Every Monday at 06:00 UTC",
-     "lastRun": {
-      "date": "2026-11-30T18:15:24Z",
-      "outcome": "skipped",
-      "event": "schedule",
-      "url": "https://github.com/stuartokin/quantum-observatory/actions/runs/46482274218"
-     },
-     "lastWorked": "2026-11-09T15:01:58Z"
-    },
-    {
-     "file": "steward.yml",
-     "name": "Steward",
-     "what": "An AI steward reads new issues and comments on the board’s GitHub page and acts on them. It only responds to Stuart.",
-     "ai": true,
-     "when": "Runs when an issue is opened or commented on",
-     "lastRun": {
-      "date": "2026-08-19T21:57:39Z",
-      "outcome": "worked",
-      "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/quantum-observatory/actions/runs/32306495846"
-     },
-     "lastWorked": "2026-08-19T21:57:39Z"
-    }
-   ],
-   "state": "paused"
   },
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",

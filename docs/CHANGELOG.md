@@ -2,6 +2,13 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-06a — Quantum Observatory card removed
+- The **Quantum Observatory** card is gone (11 boards now); its Q-Day work lives in Q-Day Research. Its site stays
+  online at horizonqltd.com/quantum-observatory/ but no longer updates: every workflow in that repo is disabled in
+  GitHub (Stuart, 6 Dec 2026; he may return to it).
+- The hub's link preview image (og:image) is now the Q-Day Research picture.
+- Rig: the status-panel check uses the Q-Day Research tile.
+
 ## 2026-12-04b — Q-Day guided demo
 - **Q-Day Research** card: the demo video and hover preview are now a silent recording of the guided demo that is
   built into the page (Qday-Research 5.3.0), labelled "Guided demo". The intro video is unchanged.
