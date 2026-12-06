@@ -486,3 +486,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 157. **Ask what makes people stop and think, not what scores them.** A short self-check works best with concrete
      scenarios, an honest "Don't know" (scored lowest) and one "Why we ask" line with its source; if answers are saved by
      position, change the storage key when the questions change (Qday-Research 5.11.0, 5 Dec 2026).
+158. **A shared copy that refetches "when stale" must also remember failed tries.** Otherwise, after one bad answer, every
+     visitor's refresh asks the source again, and a free API soon answers "too many requests" (HTTP 429) to everything.
+     Record when the next try is allowed, stop at the first 429, wait longer each time, and keep showing the last good copy
+     with its time (energy-resilience 4.260.4, 6 Dec 2026).
