@@ -499,3 +499,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      branch-published sites.
 161. **Speech: split sentences only at "full stop + space"** and hand a failing voice over from the sentence that
      failed, not the start (Qday-Research 5.11.2: decimals were dropped, the opening line was said twice).
+
+162. **Speech that repeats only on the first run after a refresh is the browser starting up.** Edge loads its online
+     voices late and can replay the first utterance. Wait for `voiceschanged` (time-limited) and speak a silent
+     warm-up (volume 0) once per page before the first real sentence (Qday-Research 5.11.4, confirmed in Edge).
+     Ask early whether a fault happens every time or only the first time.
+
