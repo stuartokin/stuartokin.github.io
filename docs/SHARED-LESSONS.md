@@ -490,3 +490,12 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      visitor's refresh asks the source again, and a free API soon answers "too many requests" (HTTP 429) to everything.
      Record when the next try is allowed, stop at the first 429, wait longer each time, and keep showing the last good copy
      with its time (energy-resilience 4.260.4, 6 Dec 2026).
+159. **A temporary raise should end by itself.** When Stuart raises a cost cap (or any limit) "for this month",
+     store it against the month (e.g. `capByMonth: {"2026-12": 60}`) beside the standing value, so it lapses without
+     anyone remembering to lower it (Qday-Research, 6 Dec 2026).
+160. **Retiring a board: remove the card, disable its workflows, keep the site.** Disable each workflow in GitHub
+     (it stays reversible), check a push starts no run, and move any hub test or og:image that used the card
+     (Quantum Observatory, 6 Dec 2026). GitHub's own pages-build-deployment cannot be disabled; it runs only for
+     branch-published sites.
+161. **Speech: split sentences only at "full stop + space"** and hand a failing voice over from the sentence that
+     failed, not the start (Qday-Research 5.11.2: decimals were dropped, the opening line was said twice).
