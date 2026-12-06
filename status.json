@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:45:39+00:00",
+ "generated": "2026-12-06T13:57:10+00:00",
  "master": {
   "paused": false
  },
@@ -7,14 +7,14 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-05T11:32:11Z",
+   "updated": "2026-12-06T13:11:37Z",
    "lastBy": "assistant",
-   "lastMessage": "5.10.0: Your exposure: one live result beside the questions, animated timeline you can drag (the quick Mosca test), data",
+   "lastMessage": "5.11.1: share image and link previews give horizonqltd.com/Qday-Research",
    "recent": {
     "you": 0,
-    "assistant": 22,
+    "assistant": 23,
     "agent": 0,
-    "script": 8,
+    "script": 7,
     "of": 30
    },
    "version": null,
@@ -93,14 +93,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-05T10:48:15Z",
+   "updated": "2026-12-06T12:46:45Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-05, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-06, weekly)",
    "recent": {
     "you": 0,
-    "assistant": 9,
+    "assistant": 8,
     "agent": 0,
-    "script": 21,
+    "script": 22,
     "of": 30
    },
    "version": null,
@@ -116,12 +116,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-05T10:46:58Z",
+      "date": "2026-12-06T12:39:52Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47511117724"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47650536607"
      },
-     "lastWorked": "2026-12-05T10:46:58Z"
+     "lastWorked": "2026-12-06T12:39:52Z"
     }
    ],
    "state": "on"
