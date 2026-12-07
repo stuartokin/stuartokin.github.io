@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:00:37+00:00",
+ "generated": "2026-12-07T16:17:53+00:00",
  "master": {
   "paused": false
  },
@@ -7,14 +7,14 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-06T13:11:37Z",
+   "updated": "2026-12-06T15:25:16Z",
    "lastBy": "assistant",
-   "lastMessage": "5.11.1: share image and link previews give horizonqltd.com/Qday-Research",
+   "lastMessage": "Roadmap: 5.11.4 tour fix confirmed by Stuart",
    "recent": {
     "you": 0,
-    "assistant": 23,
+    "assistant": 25,
     "agent": 0,
-    "script": 7,
+    "script": 5,
     "of": 30
    },
    "version": null,
@@ -43,14 +43,14 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-06T12:46:45Z",
+   "updated": "2026-12-07T11:39:20Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-06, weekly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-07, nightly)",
    "recent": {
     "you": 0,
-    "assistant": 8,
+    "assistant": 7,
     "agent": 0,
-    "script": 22,
+    "script": 23,
     "of": 30
    },
    "version": null,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-06T12:39:52Z",
+      "date": "2026-12-07T11:38:20Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47650536607"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/47812076945"
      },
-     "lastWorked": "2026-12-06T12:39:52Z"
+     "lastWorked": "2026-12-07T11:38:20Z"
     }
    ],
    "state": "on"
@@ -307,10 +307,10 @@
      "ai": true,
      "when": "Every Sunday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-11-29T14:15:38Z",
+      "date": "2026-12-06T14:25:37Z",
       "outcome": "failed",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/46271842569"
+      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/47660768877"
      }
     }
    ],
