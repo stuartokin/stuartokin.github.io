@@ -505,3 +505,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      warm-up (volume 0) once per page before the first real sentence (Qday-Research 5.11.4, confirmed in Edge).
      Ask early whether a fault happens every time or only the first time.
 
+
+163. **Chain commit steps with `&&`, and read the test count before committing.** `npm test; git commit` commits even
+     when a test failed; `npm test && git commit` does not. Check for `# fail 0` (energy-resilience 4.301, 8 Dec 2026).
+164. **A background wait-then-release can hit its time limit after the push.** Check the log and `origin/main` before
+     re-running it, or you release twice (energy-resilience 4.292 and 4.302, 8 Dec 2026).
