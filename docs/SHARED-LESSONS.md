@@ -510,3 +510,8 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      when a test failed; `npm test && git commit` does not. Check for `# fail 0` (energy-resilience 4.301, 8 Dec 2026).
 164. **A background wait-then-release can hit its time limit after the push.** Check the log and `origin/main` before
      re-running it, or you release twice (energy-resilience 4.292 and 4.302, 8 Dec 2026).
+169. **A colon followed by a space inside a plain one-line YAML value breaks the whole workflow file.** GitHub then
+     reports the workflow as having no `workflow_dispatch` (HTTP 422) and nothing can start it. Quote such values, and
+     keep a test that checks each workflow line (energy-resilience 4.323, 9 Dec 2026).
+170. **A wait loop using `pgrep -f "<text>"` matches its own command line**, so it waits for ever. Wait on a line in
+     the job's log instead (energy-resilience 4.319, 9 Dec 2026).
