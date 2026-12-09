@@ -74,6 +74,8 @@ Status as of version **2026-12-03a**. Move items between sections as they change
   refreshed with one command.
 
 ## Decided / done (don't reopen without a reason)
+- 2026-12-09: Q-Day Research card links two LinkedIn articles (Dec above Jul, stacked badges; "Dec"/"Jul" on
+  small screens). Stuart checked it works (2026-12-09a).
 - 2026-12-03: Mouse wheel / trackpad turns the carousel, one card per notch. Q-Day Research card's Open fixed
   (linked to lowercase `/qday-research/`, repo is `Qday-Research`).
 - 2026-11-20: Hidden cards live only in the `HUB_HIDDEN_CARDS` secret, never in the public `boards.json`

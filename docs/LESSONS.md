@@ -124,6 +124,8 @@ hundreds of ms there. Dispatch timing-sensitive bursts inside the page (`page.ev
   vs `offsetHeight` differ under zoom; convert by the stage's scale when measuring.
 - `box-reflect`, `backdrop-filter` and huge box-shadows are all expensive on phones; avoid.
 - LinkedIn share links carry `?utm_…`; strip them.
+- Two article badges that both show only the LinkedIn "in" mark (phones, fit tiles) can't be told apart; give
+  each a short label (`short`, e.g. "Dec") for those views. (2026-12-09)
 - Starlane Trader used to be reached via a hidden code in Apollo's Maths Missions; it now has its
   own site (`/Starlane/`) and the code isn't mentioned anywhere.
 - Light mode first looked "too white": the page, cards and toolbar were near-identical whites.
