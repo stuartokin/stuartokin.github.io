@@ -555,8 +555,12 @@ dialog.player::backdrop { background: rgb(3 5 10 / 0.82); backdrop-filter: blur(
 }
 .card .note + .go { margin-top: 0.9em; }
 /* LinkedIn article link: a small badge on the picture, top right. */
-.card .article {
+.card .articles {
   position: absolute; top: 0.6rem; right: 0.6rem; z-index: 4;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 0.35rem;
+}
+.card .article .ashort { display: none; }
+.card .article {
   display: inline-flex; align-items: center; gap: 0.4rem; height: 2rem; padding: 0 0.6rem;
   border-radius: 999px; text-decoration: none;
   background: rgb(7 11 20 / 0.78); border: 1px solid rgb(230 237 247 / 0.22); color: #e6edf7;
@@ -566,11 +570,16 @@ dialog.player::backdrop { background: rgb(3 5 10 / 0.82); backdrop-filter: blur(
 .card .article svg { width: 13px; height: 13px; fill: #4aa3f0; }
 .card .article:hover, .card .article:focus-visible { border-color: #4aa3f0; background: #0a66c2; outline: none; }
 .card .article:hover svg, .card .article:focus-visible svg { fill: #fff; }
-.oring > .card .article { transform: translateZ(3px); }
+.oring > .card .articles { transform: translateZ(3px); }
 .oring > .card:not(.ofront) .article { opacity: 0; }
 body.fit .fitgrid .article span { display: none; }
-body.fit .fitgrid .article { padding: 0; width: 1.8rem; justify-content: center; top: 0.4rem; right: 0.4rem; }
-@media (max-width: 39.99rem) { .card .article span { display: none; } .card .article { padding: 0; width: 2rem; justify-content: center; } }
+body.fit .fitgrid .article { padding: 0; width: 1.8rem; justify-content: center; }
+body.fit .fitgrid .articles { top: 0.4rem; right: 0.4rem; gap: 0.25rem; }
+/* several articles on a small badge: show the month so they can be told apart */
+body.fit .fitgrid .articles--many .article { width: auto; padding: 0 0.45rem; }
+body.fit .fitgrid .articles--many .article .ashort { display: inline; }
+@media (max-width: 39.99rem) { .card .article span { display: none; } .card .article { padding: 0; width: 2rem; justify-content: center; }
+  .card .articles--many .article { width: auto; padding: 0 0.55rem; } .card .articles--many .article .ashort { display: inline; } }
 body.fit .fitgrid .note { display: none; }
 .oring > .card:not(.ofocus) .note { display: none; }
 .player__tabs button, .player__close, .player__open {

@@ -118,6 +118,7 @@ before first paint, so nothing flashes.
       "videos": [ { "label": "Walkthrough", "media": "energy-resilience" } ],
                                            // one or more → tabs in the player; media/<media>.mp4
       "article": { "title": "…", "url": "https://www.linkedin.com/pulse/…" },   // optional
+      // or several, newest first (stacked badges): "articles": [{ "title", "url", "label": "Dec article", "short": "Dec" }, …]
       "desc": "One or two sentences.",
       "note": "…",                          // optional: dashed amber callout on the card (no icon since
                                             //   2026-12-03b; not drawn on the 3D face, shown when enlarged)

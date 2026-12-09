@@ -57,7 +57,7 @@ publishes within a minute or two. Stuart doesn't upload files any more.
 |---|---|
 | Add / edit a card | Edit `tools/boards.json` → add media (below) → `python3 tools/build.py --bump` → `cd tests && npm test` |
 | New demo video from a screen recording | `tools/make_media.sh <name> <file> "<keep ranges>" <preview-start> <still-at>` (KNOWLEDGE-BASE → Making demo videos) |
-| Add a LinkedIn article to a card | `"article": {"title": "…", "url": "…"}` in `boards.json` (strip `?utm_…` from share links) |
+| Add a LinkedIn article to a card | `"article": {"title": "…", "url": "…"}` in `boards.json` (strip `?utm_…` from share links); a second article: `"articles": [newest, older]` with `label` and `short` |
 | Change look / layout | `css/site.css` (theme tokens at the top) |
 | Change behaviour (toolbar, fit, focus, touch) | `js/site.js` |
 | Change the 3D carousel | `js/carousel3d.js` |

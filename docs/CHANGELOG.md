@@ -2,6 +2,14 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-09a — Q-Day card: two LinkedIn articles
+- The Q-Day Research card links Stuart's new article, "Don't Panic. PQC. But Do Start Testing." (Dec), above the July
+  one ("I Built a Q-Day Clock. It Kept Speeding Up."). Two badges stack at the top right of the picture, labelled
+  "Dec article" and "Jul article"; on phones and the small fit tiles they show "Dec" and "Jul" by the LinkedIn mark.
+- `boards.json` takes `"articles": [...]` (newest first, each with `label` and `short`) as well as `"article"`.
+  The 3D carousel draws one badge per article.
+- Rig: both links on the Q-Day card, newest first, no `utm_`, badges not overlapping.
+
 ## 2026-12-06a — Quantum Observatory card removed
 - The **Quantum Observatory** card is gone (11 boards now); its Q-Day work lives in Q-Day Research. Its site stays
   online at horizonqltd.com/quantum-observatory/ but no longer updates: every workflow in that repo is disabled in

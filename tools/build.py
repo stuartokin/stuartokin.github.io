@@ -71,11 +71,18 @@ def card(b, boards, base, status=None):
     about = f' data-about="{e(b["about"])}"' if b.get("about") else ""
     note = f'\n            <span class="note">{e(b["note"])}</span>' if b.get("note") else ""
     agents = " data-agents" if b["sec"] == "live" and not b.get("tag") else ""
+    # LinkedIn articles: "article" (one) or "articles" (newest first, each with a "label" such as "Dec article" and a
+    # "short" such as "Dec" for small screens). More than one stack down the top right of the picture.
+    arts = b.get("articles") or ([b["article"]] if b.get("article") else [])
     art = ""
-    if b.get("article"):
-        t, u = b["article"]["title"], b["article"]["url"]
-        art = (f'          <a class="article" href="{e(u)}" target="_blank" rel="noopener" '
-               f'title="Read my LinkedIn article: {e(t)}" aria-label="Read the LinkedIn article: {e(t)}">{LI_ICON}<span>Article</span></a>\n')
+    for a in arts:
+        t, u = a["title"], a["url"]
+        lab, short = a.get("label", "Article"), a.get("short", "")
+        sh = f'<span class="ashort">{e(short)}</span>' if short else ""
+        art += (f'            <a class="article" href="{e(u)}" target="_blank" rel="noopener" '
+                f'title="Read my LinkedIn article: {e(t)}" aria-label="Read the LinkedIn article: {e(t)}">{LI_ICON}<span>{e(lab)}</span>{sh}</a>\n')
+    if art:
+        art = f'          <span class="articles{" articles--many" if len(arts) > 1 else ""}">\n{art}          </span>\n'
     tag = re.sub(r">[^<]*<", ">" + e(b["tag"]) + "<", TAG[b["sec"]], count=1) if b.get("tag") else TAG[b["sec"]]
     href = b.get("url") or f"{base}{b['repo']}/"
     lock = (f'\n            <span class="lockbadge" aria-hidden="true">🔒 {"Sign in · by invitation" if rs.get("signin") else "Access by request"}</span>' if rs else "")

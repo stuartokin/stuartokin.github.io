@@ -107,11 +107,14 @@ function init() {
       pill(28, imgH - 74, 'WATCH DEMO', true);
       ctx.fillStyle = '#3de0c0'; ctx.beginPath(); ctx.moveTo(48, imgH - 61); ctx.lineTo(48, imgH - 37); ctx.lineTo(68, imgH - 49); ctx.closePath(); ctx.fill();
     }
-    if (card.querySelector('.article')) {
-      const lw = ctx.measureText('ARTICLE').width + 84;
-      pill(TW - 28 - lw, 26, 'ARTICLE', true);
-      ctx.fillStyle = '#4aa3f0'; ctx.font = `700 26px ${disp}`; ctx.fillText('in', TW - 28 - lw + 20, 60);
-    }
+    // LinkedIn article badges, top right, stacked when there are several
+    card.querySelectorAll('.article').forEach((a, k) => {
+      const label = ((a.querySelector('span') || {}).textContent || 'Article').trim().toUpperCase();
+      ctx.font = `500 22px ${mono}`;
+      const lw = ctx.measureText(label).width + 84, ty = 26 + k * 62;
+      pill(TW - 28 - lw, ty, label, true);
+      ctx.fillStyle = '#4aa3f0'; ctx.font = `700 26px ${disp}`; ctx.fillText('in', TW - 28 - lw + 20, ty + 34);
+    });
     // automation status, top left (see .stat in site.css)
     const st = card.querySelector('.stat');
     if (st) {

@@ -38,10 +38,10 @@
           "media": "qday-intro"
         }
       ],
-      "article": {
-        "title": "I Built a Q-Day Clock. It Kept Speeding Up.",
-        "url": "https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me"
-      },
+      "articles": [
+        {"title": "Don't Panic. PQC. But Do Start Testing.", "url": "https://www.linkedin.com/pulse/dont-panic-pqc-do-start-testing-stuart-okin-4xske", "label": "Dec article", "short": "Dec"},
+        {"title": "I Built a Q-Day Clock. It Kept Speeding Up.", "url": "https://www.linkedin.com/pulse/i-built-q-day-clock-kept-speeding-up-stuart-okin-ku1me", "label": "Jul article", "short": "Jul"}
+      ],
       "desc": "When could a quantum computer break today's encryption (RSA and elliptic-curve), and will defences be ready first? The Q-Day estimate against every major migration deadline, plus threats, vendor and sector readiness. Updated every week from checked sources and clearly labelled opinion from two AIs; every claim carries its source and date.",
       "lead": true
     },

@@ -83,7 +83,13 @@ async function check(browser, URL, devName, dev) {
     T('no sideways scroll', basics.hScroll <= 0, `${basics.hScroll}px`);
     T('version stamp matches tools/VERSION', basics.ver.includes(VERSION), basics.ver.trim());
     T('one card per board', basics.cards === boards.length, `${basics.cards} cards, ${boards.length} boards`);
-    T('article badges match boards.json', basics.articles === boards.filter(b => b.article).length, `${basics.articles}`);
+    T('article badges match boards.json', basics.articles === boards.reduce((n, b) => n + (b.articles ? b.articles.length : b.article ? 1 : 0), 0), `${basics.articles}`);
+    // 2026-12-09: the Q-Day card links both LinkedIn articles, newest first; the badges never overlap
+    const qa = await page.evaluate(() => { const c = document.querySelector('.card[data-repo="qday-research"]'), a = [...c.querySelectorAll('.article')];
+      const r = a.map(x => x.getBoundingClientRect()); return { hrefs: a.map(x => x.getAttribute('href')), labels: a.map(x => x.textContent.trim()),
+        overlap: r.length === 2 && r[0].height > 0 && r[1].height > 0 && r[0].bottom > r[1].top + 0.5 && r[1].bottom > r[0].top + 0.5 }; });
+    T('Q-Day card: both articles, newest first, badges apart', qa.hrefs.length === 2 && /dont-panic-pqc/.test(qa.hrefs[0]) && /q-day-clock/.test(qa.hrefs[1])
+      && !qa.hrefs.some(h => /utm_/.test(h)) && !qa.overlap, JSON.stringify(qa));
     T('toolbar on one line', Math.max(1, ...basics.bars) === 1, JSON.stringify(basics.bars));
     const expectView = Math.min(dev.viewport.width, 9999) >= 600 ? 'carousel' : 'tiles';
     T('first-visit view', basics.view === expectView, `${basics.view} (expected ${expectView})`);
