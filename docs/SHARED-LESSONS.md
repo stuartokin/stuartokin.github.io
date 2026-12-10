@@ -515,3 +515,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      keep a test that checks each workflow line (energy-resilience 4.323, 9 Dec 2026).
 166. **A wait loop using `pgrep -f "<text>"` matches its own command line**, so it waits for ever. Wait on a line in
      the job's log instead (energy-resilience 4.319, 9 Dec 2026).
+167. **`cmd | tee` in a GitHub workflow hides a crash.** The default shell has no pipefail, so the step goes green
+     having done nothing. Put `defaults: run: shell: bash` on any job that pipes (it adds pipefail). Also: git keeps no
+     empty folders, so create output folders in code (energy-resilience 4.328.1, 10 Dec 2026).
+168. **Ask an AI for a JSON list with room to spare.** Answers cut off at the token limit come back as broken JSON, and
+     thinking models spend part of the limit before writing. Log the stop reason and keep the whole entries of a cut-off
+     list (energy-resilience 4.328.1, 10 Dec 2026).
