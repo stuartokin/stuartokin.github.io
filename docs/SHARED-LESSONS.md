@@ -521,3 +521,12 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 168. **Ask an AI for a JSON list with room to spare.** Answers cut off at the token limit come back as broken JSON, and
      thinking models spend part of the limit before writing. Log the stop reason and keep the whole entries of a cut-off
      list (energy-resilience 4.328.1, 10 Dec 2026).
+169. **When a person often ends sessions without "wrap up", audit their messages against the repo.** Read every
+     request and decision in order, search the docs and changelog for each, and list gaps (built but not written down,
+     decided but not in the rules, plan status lines now wrong). Record the result in the repo (energy-resilience
+     docs/PROMPT-AUDIT.md: 201 items, 11 gaps, 11 Dec 2026).
+170. **Turn "did I wire everything up?" into a test.** One audit test that reads the real lists (layers, the AI's menu,
+     full-only lists, sources, README, attribution) fails the next time something new misses a place. The first run
+     found a full-version layer offered to everyone and 32 sources missing from the README (energy-resilience 4.348).
+171. **A test port in use may be a release in progress.** Do not stop the server on it; wait, or the release fails
+     (energy-resilience, 11 Dec 2026).
