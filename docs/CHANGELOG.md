@@ -2,6 +2,13 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-11a — Controller check page
+- New page **pad.html** ("Controller check", linked in the footer): plug in a game controller, press a button, and
+  every button and stick the browser reads lights up, with standard names (A, B, LB, D-pad…) when the browser uses
+  the standard layout. A summary box lists the controller's name, layout and every button pressed, to copy and send.
+  Made to check Stuart's controller before adding controller support to Starlane and Retro Arcade.
+- Rig: a simulated controller shows, lights A and fills the summary on phone and laptop; page not wider than the screen.
+
 ## 2026-12-09a — Q-Day card: two LinkedIn articles
 - The Q-Day Research card links Stuart's new article, "Don't Panic. PQC. But Do Start Testing." (Dec), above the July
   one ("I Built a Q-Day Clock. It Kept Speeding Up."). Two badges stack at the top right of the picture, labelled

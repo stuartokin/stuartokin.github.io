@@ -474,6 +474,25 @@ async function check(browser, URL, devName, dev) {
     record(dn, 'privacy page has no script errors', perrs.length === 0, perrs.join(' | '));
     await pc.close();
   }
+  // Controller check page (11 Dec 2026): a simulated pad must show, light its pressed button and fill the summary
+  for (const [dn, vp] of [['phone', { width: 390, height: 844 }], ['laptop', { width: 1440, height: 900 }]]) {
+    const pc = await browser.newContext({ viewport: vp }); const pp = await pc.newPage();
+    const perrs = []; pp.on('pageerror', e => perrs.push(e.message));
+    await pp.addInitScript(() => {
+      const btn = i => ({ pressed: i === 0, value: i === 0 ? 1 : 0, touched: false });
+      window.__pad = { id: 'Test controller (STANDARD GAMEPAD)', index: 0, connected: true, mapping: 'standard', axes: [0.5, -1, 0, 0], buttons: Array.from({ length: 17 }, (_, i) => btn(i)), timestamp: 1 };
+      navigator.getGamepads = () => [window.__pad, null, null, null];
+    });
+    try {
+      const res = await pp.goto(URL + 'pad.html');
+      await pp.waitForFunction(() => document.querySelector('#pad0 .b.on'), null, { timeout: 5000 });
+      const pg = await pp.evaluate(() => ({ h1: (document.querySelector('h1') || {}).textContent, none: getComputedStyle(document.getElementById('none')).display, on: [...document.querySelectorAll('#pad0 .b.on')].map(b => b.textContent), sum: document.getElementById('sum').value, foot: document.body.textContent.includes('Written in a personal capacity and do not represent the position of any organisation I am engaged with.'), side: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - innerWidth }));
+      record(dn, 'controller check shows the pad, lights A and fills the summary', res && res.ok() && pg.h1 === 'Controller check' && pg.none === 'none' && pg.on.length === 1 && /A \(bottom\)/.test(pg.on[0]) && /Pressed: 0 A/.test(pg.sum) && /mapping=standard/.test(pg.sum) && pg.foot, JSON.stringify(pg));
+      record(dn, 'controller check page not wider than the screen', pg.side <= 1, `${pg.side}px`);
+    } catch (e) { record(dn, 'controller check page loads', false, e.message.split('\n')[0]); }
+    record(dn, 'controller check page has no script errors', perrs.length === 0, perrs.join(' | '));
+    await pc.close();
+  }
 
   await browser.close();
   if (server) server.close();

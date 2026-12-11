@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Controller check — HorizonQ Observatories</title>
+    <meta name="description" content="Plug in a game controller and see every button and stick your browser reads." />
+    <script>
+      try { var t = localStorage.getItem('obs.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Newsreader:opsz,wght@6..72,400&family=IBM+Plex+Mono&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ground: #070b14; --panel: #131c2c; --hairline: #1e2a3e; --ink: #e6edf7; --muted: #8697b0; --accent: #3de0c0; --on: #3de0c0; color-scheme: dark; }
+      :root[data-theme="light"] { --ground: #ebe6dc; --panel: #f8f5ef; --hairline: #cfc5b3; --ink: #1d1a16; --muted: #4f4840; --accent: #0b6e60; --on: #0b6e60; color-scheme: light; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--ground); color: var(--ink); font: 1.05rem/1.55 'Newsreader', Georgia, serif; }
+      main { max-width: 52rem; margin: 0 auto; padding: 2rem 16px 3rem; }
+      h1, h2 { font-family: 'Archivo', 'Helvetica Neue', sans-serif; line-height: 1.2; }
+      h1 { font-size: 1.8rem; margin: 1rem 0 0.3rem; }
+      h2 { font-size: 1.15rem; margin: 1.6rem 0 0.5rem; }
+      a { color: var(--accent); overflow-wrap: anywhere; }
+      .muted { color: var(--muted); }
+      .pad { background: var(--panel); border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin: 1rem 0; }
+      .pad h2 { margin-top: 0; overflow-wrap: anywhere; }
+      .btns { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 6px; }
+      .b { border: 1px solid var(--hairline); border-radius: 8px; padding: 6px 8px; font: 0.85rem/1.25 'IBM Plex Mono', monospace; transition: background 0.05s; }
+      .b.on { background: var(--on); color: var(--ground); border-color: var(--on); }
+      .b.seen { border-color: var(--accent); }
+      .sticks { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
+      .stick { width: 110px; text-align: center; font: 0.8rem 'IBM Plex Mono', monospace; }
+      .ring { position: relative; width: 96px; height: 96px; margin: 0 auto 4px; border: 2px solid var(--hairline); border-radius: 50%; }
+      .dot { position: absolute; left: 50%; top: 50%; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--accent); }
+      .axes { font: 0.8rem/1.5 'IBM Plex Mono', monospace; margin-top: 10px; overflow-wrap: anywhere; }
+      textarea { width: 100%; min-height: 7rem; background: var(--panel); color: var(--ink); border: 1px solid var(--hairline); border-radius: 8px; padding: 8px; font: 0.8rem/1.4 'IBM Plex Mono', monospace; }
+      button { font: 600 0.95rem 'Archivo', sans-serif; background: var(--accent); color: var(--ground); border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+      #none { font-size: 1.15rem; }
+      footer { border-top: 1px solid var(--hairline); margin-top: 2.5rem; padding-top: 1rem; color: var(--muted); font-size: 0.95rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./">← HorizonQ Observatories</a></p>
+      <h1>Controller check</h1>
+      <p class="muted">Plug in a game controller, then press any button. Every button and stick your browser reads lights up below. Buttons you have pressed keep an outline, so you can tick them all off.</p>
+      <p id="none">🎮 No controller seen yet. Plug one in and <strong>press a button</strong> (browsers only show a controller after a press).</p>
+      <div id="pads"></div>
+      <h2>Summary to send</h2>
+      <p class="muted">Press every button and move both sticks, then copy this and send it.</p>
+      <textarea id="sum" readonly></textarea>
+      <p><button id="copy" type="button">Copy summary</button> <span id="copied" class="muted"></span></p>
+      <footer>Written in a personal capacity and do not represent the position of any organisation I am engaged with.</footer>
+    </main>
+    <script>
+      (function () {
+        // Names for the browser's "standard" layout (Xbox-style; PlayStation and Switch pads use the same positions).
+        var STD = ['A (bottom)', 'B (right)', 'X (left)', 'Y (top)', 'LB', 'RB', 'LT', 'RT', 'Back / Select', 'Start / Menu', 'Left stick press', 'Right stick press', 'D-pad up', 'D-pad down', 'D-pad left', 'D-pad right', 'Home / Guide'];
+        var seen = {}, axMax = {}, built = {};
+        var padsEl = document.getElementById('pads'), noneEl = document.getElementById('none'), sumEl = document.getElementById('sum');
+        function nameOf(p, i) { return (p.mapping === 'standard' && STD[i]) ? STD[i] : 'Button ' + i; }
+        function build(p) {
+          var d = document.createElement('section');
+          d.className = 'pad'; d.id = 'pad' + p.index;
+          var h = '<h2></h2><p class="muted info"></p><div class="btns">';
+          for (var i = 0; i < p.buttons.length; i++) h += '<div class="b" data-i="' + i + '">' + i + ' · ' + nameOf(p, i) + '</div>';
+          h += '</div><div class="sticks">';
+          for (var s = 0; s + 1 < p.axes.length; s += 2) h += '<div class="stick"><div class="ring"><div class="dot"></div></div>axes ' + s + ' + ' + (s + 1) + (p.mapping === 'standard' && s < 4 ? (s ? ' (right stick)' : ' (left stick)') : '') + '</div>';
+          h += '</div><div class="axes"></div>';
+          d.innerHTML = h;
+          d.querySelector('h2').textContent = '🎮 ' + p.id;
+          d.querySelector('.info').textContent = 'Slot ' + p.index + ' · layout: ' + (p.mapping === 'standard' ? 'standard (games can use their usual button names)' : 'not standard (' + (p.mapping || 'none') + ') — games may need the buttons set by hand') + ' · ' + p.buttons.length + ' buttons, ' + p.axes.length + ' axes';
+          padsEl.appendChild(d);
+          built[p.index] = d;
+        }
+        function frame() {
+          var list = [];
+          try { list = navigator.getGamepads ? [].slice.call(navigator.getGamepads()) : []; } catch (e) {}
+          list = list.filter(function (p) { return p && p.connected; });
+          noneEl.style.display = list.length ? 'none' : '';
+          Object.keys(built).forEach(function (k) { if (!list.some(function (p) { return String(p.index) === k; })) { built[k].remove(); delete built[k]; } });
+          var lines = ['Controller check, ' + new Date().toISOString().slice(0, 10) + ', ' + navigator.userAgent];
+          list.forEach(function (p) {
+            if (!built[p.index]) build(p);
+            var d = built[p.index], sk = p.index;
+            seen[sk] = seen[sk] || {}; axMax[sk] = axMax[sk] || {};
+            var bs = d.querySelectorAll('.b');
+            p.buttons.forEach(function (b, i) {
+              var on = b.pressed || b.value > 0.5;
+              if (on) seen[sk][i] = true;
+              if (bs[i]) { bs[i].classList.toggle('on', on); bs[i].classList.toggle('seen', !!seen[sk][i]); }
+            });
+            p.axes.forEach(function (v, i) { if (Math.abs(v) > Math.abs(axMax[sk][i] || 0)) axMax[sk][i] = v; });
+            var dots = d.querySelectorAll('.dot');
+            for (var s = 0; s < dots.length; s++) dots[s].style.transform = 'translate(' + (p.axes[s * 2] * 39) + 'px,' + (p.axes[s * 2 + 1] * 39) + 'px)';
+            d.querySelector('.axes').textContent = 'Axes now: ' + p.axes.map(function (v, i) { return i + '=' + v.toFixed(2); }).join('  ');
+            var pressed = Object.keys(seen[sk]).map(Number).sort(function (a, b) { return a - b; });
+            lines.push('Pad ' + p.index + ': "' + p.id + '", mapping=' + (p.mapping || 'none') + ', ' + p.buttons.length + ' buttons, ' + p.axes.length + ' axes');
+            lines.push('  Pressed: ' + (pressed.length ? pressed.map(function (i) { return i + ' ' + nameOf(p, i); }).join(', ') : 'none yet') + ' (' + pressed.length + ' of ' + p.buttons.length + ')');
+            lines.push('  Axis furthest: ' + p.axes.map(function (v, i) { return i + '=' + (axMax[sk][i] || 0).toFixed(2); }).join(' '));
+          });
+          if (!list.length) lines.push('No controller seen.');
+          var t = lines.join('\n');
+          if (sumEl.value !== t) sumEl.value = t;
+          requestAnimationFrame(frame);
+        }
+        window.addEventListener('gamepadconnected', function () { noneEl.style.display = 'none'; });
+        document.getElementById('copy').addEventListener('click', function () {
+          var done = function () { document.getElementById('copied').textContent = 'Copied.'; };
+          if (navigator.clipboard) navigator.clipboard.writeText(sumEl.value).then(done, function () { sumEl.select(); document.execCommand('copy'); done(); });
+          else { sumEl.select(); document.execCommand('copy'); done(); }
+        });
+        requestAnimationFrame(frame);
+      })();
+    </script>
+  </body>
+</html>
