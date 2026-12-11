@@ -540,3 +540,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      gets a controller for free (RetroArcade `play.html`, 11 Dec 2026).
 175. **Two rigs, one port.** Starlane's and ApolloMaths' rigs both default to 8765 and serve each other's files; run
      one at a time or set `RIG_PORT` (11 Dec 2026).
+176. **When a feature is added "to the games", check every door a child can open.** Controllers went into Starlane and
+     the Retro Arcade, but ApolloMaths also has 11 built-in games that look the same; that's where Stuart tried it.
+     Chromium reads gamepads in same-origin frames as well as the top page (no frame-focus rule), so framed sites were
+     never the problem (ApolloMaths 2.92, 11 Dec 2026).
