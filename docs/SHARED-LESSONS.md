@@ -530,3 +530,13 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      found a full-version layer offered to everyone and 32 sources missing from the README (energy-resilience 4.348).
 171. **A test port in use may be a release in progress.** Do not stop the server on it; wait, or the release fails
      (energy-resilience, 11 Dec 2026).
+172. **A cloud session can't see a USB controller.** Check hardware through the browser it will be used in: the hub's
+     `pad.html` (Controller check) shows every button and stick and gives a summary to paste back (11 Dec 2026).
+173. **Test controllers with a simulated pad.** Replace `navigator.getGamepads` before the page loads (Playwright
+     `add_init_script`) with an object whose `buttons[i].pressed` and `axes` the test sets; read once per frame in the
+     page, so wait a frame or two after each change (Starlane `test_gamepad.py`, RetroArcade `checkPad`, 11 Dec 2026).
+174. **Add controllers to pages you mustn't edit by framing them.** A same-origin wrapper page can send key presses into
+     a frame (`new frameWin.KeyboardEvent('keydown',{key})` dispatched inside it), so every game that understands keys
+     gets a controller for free (RetroArcade `play.html`, 11 Dec 2026).
+175. **Two rigs, one port.** Starlane's and ApolloMaths' rigs both default to 8765 and serve each other's files; run
+     one at a time or set `RIG_PORT` (11 Dec 2026).
