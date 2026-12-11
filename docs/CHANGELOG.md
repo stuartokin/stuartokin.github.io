@@ -2,6 +2,11 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2026-12-11b — Privacy page: Intelligent Oversight alerts
+- `privacy.html` gains a short section on Intelligent Oversight alerts in the GB Energy Map: what is kept, that email is
+  off unless chosen, sent by Resend (EU) from oversight@alerts.horizonqltd.com, the stop link, and that the send record
+  keeps no words.
+
 ## 2026-12-11a — Controller check page
 - New page **pad.html** ("Controller check", linked in the footer): plug in a game controller, press a button, and
   every button and stick the browser reads lights up, with standard names (A, B, LB, D-pad…) when the browser uses
