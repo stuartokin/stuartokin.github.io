@@ -544,3 +544,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      the Retro Arcade, but ApolloMaths also has 11 built-in games that look the same; that's where Stuart tried it.
      Chromium reads gamepads in same-origin frames as well as the top page (no frame-focus rule), so framed sites were
      never the problem (ApolloMaths 2.92, 11 Dec 2026).
+177. **Leave a pixel of slack in layout checks.** A header that measured exactly the iPad width locally failed in CI by
+     1 px because CI's fonts render slightly wider; give width checks a small allowance or keep real space spare
+     (energy-resilience 4.363, 12 Dec 2026).
+178. **Check the extremes of every new data series before charting it.** Meter faults (0 Hz frequency, 0 MW wind) and
+     "Total" or "Cumulative total" rows in published tables look like real points and make false records; filter them,
+     count what was left out and say so (energy-resilience 4.364–4.365, 12 Dec 2026).
+179. **An element screenshot of a scrolling window shows blank space below the fold.** It is the window's clipping, not
+     a bug; scroll the window itself and take screen shots to see the rest (12 Dec 2026).
