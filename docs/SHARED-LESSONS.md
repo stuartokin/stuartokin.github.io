@@ -579,3 +579,13 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 187. **A screen with a timer must fit without scrolling.** The size check passed a timed question because scrolling
      lists count as fitting, yet a phone showed one and a half of four answers. For anything on a clock, check that
      every choice is on screen at the smallest size, and look at the picture (StarlaneRoblox 0.21.0, 2026-12-14).
+188. **A guard test must not spell the word it hides.** Six tests that checked a name never appears in the site or
+     docs each contained that name, in the pattern or in the failure message. Compare a fingerprint (a hash) of each
+     word instead, and keep the message neutral (energy-resilience 4.418, 2026-12-14).
+189. **Changing the words on a window is not the change.** A window said "it does not search the internet" for three
+     days while the request behind it still had search switched on. When a rule changes what the software does, change
+     the call and put the test on the call, not only on the sentence (energy-resilience 4.417, 2026-12-14).
+190. **"Small" is judged by what a person sees, not by the size of the change.** A one-line fix for a blank title would
+     have put new words in large type on the opening screen of 18 talks, two days before a presentation. Before calling
+     a change small, look at every place the value is drawn; when in doubt before an event, leave it and say so
+     (energy-resilience 4.418, 2026-12-14).
