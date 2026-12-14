@@ -552,3 +552,10 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      count what was left out and say so (energy-resilience 4.364–4.365, 12 Dec 2026).
 179. **An element screenshot of a scrolling window shows blank space below the fold.** It is the window's clipping, not
      a bug; scroll the window itself and take screen shots to see the rest (12 Dec 2026).
+180. **A new modal changes what Esc does in every test.** A "working on it" screen whose Esc means Cancel made an old
+     test's Esc reopen the previous view, which covered the next window and failed four unrelated checks. After adding
+     a modal or overlay, search the tests for `Escape` (energy-resilience 4.405, 14 Dec 2026).
+181. **One-off requests passed to a window can be lost if it mounts twice.** A window that reads and deletes a stored
+     request, and also listens for an event, came up empty when it mounted twice (the event fell between mounts). Keep
+     the request in memory for a few seconds; logging every app event in the live check found it in one run
+     (energy-resilience 4.406, 14 Dec 2026).
