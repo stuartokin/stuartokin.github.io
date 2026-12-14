@@ -565,3 +565,10 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 183. **Keep a demo apart with one marker table and one query clause,** not a flag in every
    screen: every list adds the same clause, reset deletes only marked rows, and nothing real
    can be touched. (energy-resilience, 2026-12-14)
+184. **Check every screen at many device sizes, and change the size while it is open.** Folding phones (Galaxy Z
+     Fold) change size mid-session; one-size checks missed a goal off the bottom of phones, a results screen a
+     controller couldn't leave, and panels that never re-laid out. Long text that auto-shrinks to fit is unreadable on
+     phones: use fixed sizes per device and let it scroll (StarlaneRoblox 0.20.0, 2026-12-15).
+185. **On touch, a press should be a tap, not a touch.** A thumb landing to drag the view, or sliding over a button
+     while steering, must not trigger anything: count only short, still taps, and need a hold for anything big
+     (StarlaneRoblox 0.20.1, 2026-12-15).
