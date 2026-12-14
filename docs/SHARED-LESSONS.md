@@ -589,3 +589,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      have put new words in large type on the opening screen of 18 talks, two days before a presentation. Before calling
      a change small, look at every place the value is drawn; when in doubt before an event, leave it and say so
      (energy-resilience 4.418, 2026-12-14).
+191. **Averages of timings hide the truth when old records are mixed in.** A speed table kept averaging records made
+     before a measuring fix, so "first map" read 5 to 80 minutes while real opening times were 2 to 3 seconds. After
+     fixing how something is measured, count only records made since the fix, show the middle value and how many
+     records it rests on, and say what was left out (energy-resilience 4.420, 2026-12-14).
+192. **Libraries have limits a local test cannot reach.** Drawing about 67,000 map points as icons instead of dots
+     passed the map library's per-tile limit and stopped the map drawing for one user; the local build had no such data,
+     so no test saw it. Keep dense layers simple when zoomed out, and read the error records' traces: they named the
+     cause (energy-resilience 4.420, 2026-12-14).
