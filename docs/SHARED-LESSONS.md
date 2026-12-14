@@ -559,3 +559,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      request, and also listens for an event, came up empty when it mounted twice (the event fell between mounts). Keep
      the request in memory for a few seconds; logging every app event in the live check found it in one run
      (energy-resilience 4.406, 14 Dec 2026).
+182. **Check screenshots as each kind of user, not only the owner.** A merge copied evidence
+   with its author's email, which the other person could then see. Look at what a non-owner sees
+   whenever data moves between private records. (energy-resilience, 2026-12-14)
+183. **Keep a demo apart with one marker table and one query clause,** not a flag in every
+   screen: every list adds the same clause, reset deletes only marked rows, and nothing real
+   can be touched. (energy-resilience, 2026-12-14)
