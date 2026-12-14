@@ -572,3 +572,10 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 185. **On touch, a press should be a tap, not a touch.** A thumb landing to drag the view, or sliding over a button
      while steering, must not trigger anything: count only short, still taps, and need a hold for anything big
      (StarlaneRoblox 0.20.1, 2026-12-15).
+186. **Helpers share one web-search allowance, and may not be able to open pages at all.** Several research helpers
+     used the whole turn's searches, so the planned independent second check could not run; and they could read only
+     search summaries, not the pages. Set each helper a search budget, keep some back for the check, and record against
+     each fact how it was confirmed (page read, or summary only) (StarlaneRoblox 0.21.0, 2026-12-14).
+187. **A screen with a timer must fit without scrolling.** The size check passed a timed question because scrolling
+     lists count as fitting, yet a phone showed one and a half of four answers. For anything on a clock, check that
+     every choice is on screen at the smallest size, and look at the picture (StarlaneRoblox 0.21.0, 2026-12-14).
