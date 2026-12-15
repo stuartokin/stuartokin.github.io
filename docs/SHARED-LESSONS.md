@@ -619,3 +619,11 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 198. **A held-back attempt's pull request blocks the next one on the same branch.** GitHub allows one open pull
      request per branch; a retry that reuses the branch name can't open its own and falls back or fails. Close
      the leftover first (RetroArcade, 2026-12-15).
+199. **Read the error log before guessing at a cause.** "This game needed two players" looked like a co-op rule;
+     the code always let one person do both halves. The log showed the puzzles had failed for everyone in an
+     older version, and the task's wording ("one does this, one does that") did the rest (StarlaneRoblox 0.43.0,
+     2026-12-15).
+200. **A new state that "counts as" an old one inherits all its rules.** Landing counted as docked, so the
+     airlock of a ship parked on a planet would have opened onto the space station. When you add a special case
+     of an existing state, list every rule that reads that state and decide each one (StarlaneRoblox 0.43.0,
+     2026-12-15).
