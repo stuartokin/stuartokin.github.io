@@ -597,3 +597,18 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      passed the map library's per-tile limit and stopped the map drawing for one user; the local build had no such data,
      so no test saw it. Keep dense layers simple when zoomed out, and read the error records' traces: they named the
      cause (energy-resilience 4.420, 2026-12-14).
+193. **A screen must not promise what the next screen refuses.** A chart drew an eight-jump route and the drive
+     then said only "Not enough fuel", with nothing to set the first step; the owner went round in a loop. When
+     one part shows a plan, follow it through to the part that carries it out, and make every refusal say what to
+     do next (StarlaneRoblox 0.29.0, 2026-12-15).
+194. **Count what was really placed, not what was asked for.** A layout asked for stools on top of the table
+     they belonged to; the placing function quietly refused each one, so no café had a seat for seventeen
+     releases. Where a function may refuse without an error, test the result exists (StarlaneRoblox 0.29.0,
+     2026-12-14).
+195. **A check that is "still running" has not failed.** A publish worked, but the hosted check after it sat
+     waiting for five minutes and the job went red; run again, it passed unchanged. Read the log before
+     believing a red cross, and let the script start a slow check a second time before failing
+     (StarlaneRoblox 0.29.0, 2026-12-14).
+196. **Check a clip is whole before reading it.** A 14-second clip arrived with 6 seconds of picture. Compare
+     the number of frames with the length, say what was and was not seen, and label any guess about the rest
+     as a guess (StarlaneRoblox, 2026-12-15).
