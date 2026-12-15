@@ -612,3 +612,10 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 196. **Check a clip is whole before reading it.** A 14-second clip arrived with 6 seconds of picture. Compare
      the number of frames with the length, say what was and was not seen, and label any guess about the rest
      as a guess (StarlaneRoblox, 2026-12-15).
+197. **Tests must count what is there, never hard-code how many there are.** A "lots of games" check expected
+     "1 / 51" (11 real games + 40 pretend). Every AI run that added a game got "1 / 52" and was held back four
+     weeks running, though the AI's work was fine. Read the failing check's name before blaming what it tested
+     (RetroArcade, 2026-12-14).
+198. **A held-back attempt's pull request blocks the next one on the same branch.** GitHub allows one open pull
+     request per branch; a retry that reuses the branch name can't open its own and falls back or fails. Close
+     the leftover first (RetroArcade, 2026-12-15).
