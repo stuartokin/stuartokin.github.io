@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:38:51+00:00",
+ "generated": "2026-12-17T11:16:23+00:00",
  "master": {
   "paused": false
  },
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-16T13:31:15Z",
+   "updated": "2026-12-17T08:31:11Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-16, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-17, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-16T13:30:11Z",
+      "date": "2026-12-17T08:29:50Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/49808194602"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/50010623065"
      },
-     "lastWorked": "2026-12-16T13:30:11Z"
+     "lastWorked": "2026-12-17T08:29:50Z"
     }
    ],
    "state": "on"
@@ -79,13 +79,13 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-12-15T07:40:16Z",
-   "lastBy": "script",
-   "lastMessage": "Build index.html from src",
+   "updated": "2026-12-16T16:40:26Z",
+   "lastBy": "agent",
+   "lastMessage": "Publish the AI-enhanced version",
    "recent": {
-    "you": 7,
+    "you": 6,
     "assistant": 2,
-    "agent": 14,
+    "agent": 15,
     "script": 7,
     "of": 30
    },
@@ -130,12 +130,12 @@
      "ai": true,
      "when": "Every Wednesday at 05:23 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-12-10T00:23:42Z",
-      "outcome": "worked",
+      "date": "2026-12-16T19:41:00Z",
+      "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/48439335477"
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/49887394357"
      },
-     "lastWorked": "2026-12-10T00:23:42Z"
+     "lastWorked": "2026-12-16T16:08:52Z"
     }
    ],
    "state": "on"
