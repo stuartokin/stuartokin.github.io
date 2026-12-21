@@ -627,3 +627,12 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      airlock of a ship parked on a planet would have opened onto the space station. When you add a special case
      of an existing state, list every rule that reads that state and decide each one (StarlaneRoblox 0.43.0,
      2026-12-15).
+201. **A 3D (CSS) card exactly side-on to its parent never gets clicks.** On a turning ring of cards, any card sitting
+     at 90° or 270° to the ring (12 cards do this) looks fine at the front but its buttons are dead. Turn each card
+     itself, not the ring, and test by really pressing every card's buttons (RetroArcade 1.4.1, 2026-12-21).
+202. **GitHub can refuse a merge just after a push.** It works out "mergeable" in the background, so a workflow that
+     merges straight away can fail on a good pull request. Wait until it has the latest commit and says yes, then
+     retry for a couple of minutes (RetroArcade, `tools/evolve/publish-pr.sh`, 2026-12-21).
+203. **Notes can claim a fix the commit doesn't hold.** A workflow fix was written up in four documents but the
+     workflow file was never changed. Before wrapping up, compare `git show --stat` with what the notes say
+     (RetroArcade, 2026-12-21).
