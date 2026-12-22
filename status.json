@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:21:06+00:00",
+ "generated": "2026-12-22T12:06:26+00:00",
  "master": {
   "paused": false
  },
@@ -7,14 +7,14 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-14T23:11:14Z",
+   "updated": "2026-12-21T13:27:54Z",
    "lastBy": "script",
-   "lastMessage": "Weekly run 2026-12-14: 0 new signal(s), 26 held, clock not moved, £0.86; sources: 309 confirmed, 95 partial, 8 no quote ",
+   "lastMessage": "Weekly run 2026-12-21: 0 new signal(s), 30 held, clock not moved, £0.98; sources: 320 confirmed, 96 partial, 8 no quote ",
    "recent": {
     "you": 0,
-    "assistant": 25,
+    "assistant": 24,
     "agent": 0,
-    "script": 5,
+    "script": 6,
     "of": 30
    },
    "version": null,
@@ -30,12 +30,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-12-14T22:54:18Z",
+      "date": "2026-12-21T13:11:36Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/49413671295"
+      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/50808149102"
      },
-     "lastWorked": "2026-12-14T22:54:18Z"
+     "lastWorked": "2026-12-21T13:11:36Z"
     }
    ],
    "state": "on"
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-21T09:00:49Z",
+   "updated": "2026-12-22T09:00:44Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-21, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-22, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-21T08:59:01Z",
+      "date": "2026-12-22T08:58:41Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/50765135275"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/51016533204"
      },
-     "lastWorked": "2026-12-21T08:59:01Z"
+     "lastWorked": "2026-12-22T08:58:41Z"
     }
    ],
    "state": "on"
@@ -79,17 +79,17 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-12-16T16:40:26Z",
-   "lastBy": "agent",
-   "lastMessage": "Publish the AI-enhanced version",
+   "updated": "2026-12-21T13:39:29Z",
+   "lastBy": "script",
+   "lastMessage": "Build index.html from src",
    "recent": {
-    "you": 6,
+    "you": 5,
     "assistant": 2,
     "agent": 15,
-    "script": 7,
+    "script": 8,
     "of": 30
    },
-   "version": "13.4 · data revision 43",
+   "version": "13.4 · data revision 44",
    "switch": {
     "local": false,
     "master": false
@@ -102,12 +102,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-12-15T07:04:01Z",
-      "outcome": "worked",
+      "date": "2026-12-21T19:27:04Z",
+      "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/49484643331"
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/50880478622"
      },
-     "lastWorked": "2026-12-15T07:04:01Z"
+     "lastWorked": "2026-12-21T13:04:35Z"
     },
     {
      "file": "deep-search.yml",
@@ -284,17 +284,17 @@
   "RetroArcade": {
    "repo": "RetroArcade",
    "url": "https://github.com/stuartokin/RetroArcade",
-   "updated": "2026-12-15T07:21:42Z",
+   "updated": "2026-12-21T22:41:58Z",
    "lastBy": "assistant",
-   "lastMessage": "Wrap-up: notes on the empty red Tests run and backup tags from cloud sessions",
+   "lastMessage": "Weekly AI run: wait and retry the merge, close leftover pull requests (#8)",
    "recent": {
     "you": 1,
-    "assistant": 18,
+    "assistant": 21,
     "agent": 1,
     "script": 4,
-    "of": 24
+    "of": 27
    },
-   "version": "1.4.0",
+   "version": "1.4.1",
    "switch": {
     "local": false,
     "master": false
