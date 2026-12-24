@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:50:19+00:00",
+ "generated": "2026-12-24T11:56:57+00:00",
  "master": {
   "paused": false
  },
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-23T08:51:21Z",
+   "updated": "2026-12-24T08:56:09Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-23, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-24, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-23T08:50:07Z",
+      "date": "2026-12-24T08:54:38Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/51290768678"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/51549981295"
      },
-     "lastWorked": "2026-12-23T08:50:07Z"
+     "lastWorked": "2026-12-24T08:54:38Z"
     }
    ],
    "state": "on"
@@ -79,9 +79,9 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-12-21T13:39:29Z",
-   "lastBy": "script",
-   "lastMessage": "Build index.html from src",
+   "updated": "2026-12-23T12:55:02Z",
+   "lastBy": "agent",
+   "lastMessage": "Publish the AI-enhanced version",
    "recent": {
     "you": 5,
     "assistant": 2,
@@ -130,12 +130,12 @@
      "ai": true,
      "when": "Every Wednesday at 05:23 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-12-16T19:41:00Z",
+      "date": "2026-12-23T16:54:16Z",
       "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/49887394357"
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/51387403519"
      },
-     "lastWorked": "2026-12-16T16:08:52Z"
+     "lastWorked": "2026-12-23T12:29:46Z"
     }
    ],
    "state": "on"
