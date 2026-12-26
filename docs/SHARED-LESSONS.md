@@ -627,3 +627,9 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      airlock of a ship parked on a planet would have opened onto the space station. When you add a special case
      of an existing state, list every rule that reads that state and decide each one (StarlaneRoblox 0.43.0,
      2026-12-15).
+201. **A way out belongs to the state, not to a button.** A seat was let go only by the buttons on its last card, so
+     closing the card any other way left the player stuck. Release people whenever the thing holding them ends,
+     however it ended (StarlaneRoblox 0.371.0, 2026-12-26).
+202. **Don't run two batches of tests in one folder if the runner writes files there.** They pull files from under
+     each other and it looks like a missing module. Name everything in one run, or use a second git worktree
+     (StarlaneRoblox 0.375.0, 2026-12-26).
