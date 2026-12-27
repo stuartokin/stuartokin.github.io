@@ -633,3 +633,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 202. **Don't run two batches of tests in one folder if the runner writes files there.** They pull files from under
      each other and it looks like a missing module. Name everything in one run, or use a second git worktree
      (StarlaneRoblox 0.375.0, 2026-12-26).
+203. **A check that isn't in the usual run stops being a check.** A walk-through test had been failing for dozens of
+     releases and nobody saw, because it was never added to the list the test command runs. Add every new check to
+     that list the day it's written, and fix its clock: this one also passed or failed by the time of day
+     (StarlaneRoblox 0.390.1, 2026-12-27).
