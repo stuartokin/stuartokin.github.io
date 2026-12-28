@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:27:23+00:00",
+ "generated": "2026-12-28T13:42:01+00:00",
  "master": {
   "paused": false
  },
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-27T10:48:19Z",
+   "updated": "2026-12-28T09:53:31Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-27, weekly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-28, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-27T10:44:42Z",
+      "date": "2026-12-28T09:51:58Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/52096791549"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/52270073676"
      },
-     "lastWorked": "2026-12-27T10:44:42Z"
+     "lastWorked": "2026-12-28T09:51:58Z"
     }
    ],
    "state": "on"
@@ -284,15 +284,15 @@
   "RetroArcade": {
    "repo": "RetroArcade",
    "url": "https://github.com/stuartokin/RetroArcade",
-   "updated": "2026-12-21T22:41:58Z",
-   "lastBy": "assistant",
-   "lastMessage": "Weekly AI run: wait and retry the merge, close leftover pull requests (#8)",
+   "updated": "2026-12-27T12:11:03Z",
+   "lastBy": "script",
+   "lastMessage": "🤖 AI run 8 — Maze Muncher dives under the sea, and Invaders moves to a moon base (#10)",
    "recent": {
     "you": 1,
     "assistant": 21,
     "agent": 1,
-    "script": 4,
-    "of": 27
+    "script": 5,
+    "of": 28
    },
    "version": "1.4.1",
    "switch": {
@@ -307,15 +307,15 @@
      "ai": true,
      "when": "Every Sunday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-12-20T10:50:13Z",
-      "outcome": "failed",
+      "date": "2026-12-27T11:48:13Z",
+      "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/50615518016"
+      "url": "https://github.com/stuartokin/RetroArcade/actions/runs/52103912307"
      },
-     "lastWorked": "2026-12-15T00:27:34Z"
+     "lastWorked": "2026-12-27T11:48:13Z"
     }
    ],
-   "state": "failed"
+   "state": "on"
   }
  }
 }
