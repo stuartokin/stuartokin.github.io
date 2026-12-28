@@ -637,3 +637,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      releases and nobody saw, because it was never added to the list the test command runs. Add every new check to
      that list the day it's written, and fix its clock: this one also passed or failed by the time of day
      (StarlaneRoblox 0.390.1, 2026-12-27).
+204. **A largest text size in pixels is a small size on a big screen.** Subtitles capped at 34 pixels were fine on a
+     phone and half the usual size on a 2560-wide window. Size important words as a share of the screen's height, with
+     a smallest size, and look at the biggest screen as well as the smallest (StarlaneRoblox 0.391.0, 2026-12-28).
