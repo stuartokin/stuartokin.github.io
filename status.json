@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:42:01+00:00",
+ "generated": "2026-12-29T13:05:02+00:00",
  "master": {
   "paused": false
  },
@@ -7,14 +7,14 @@
   "qday-research": {
    "repo": "qday-research",
    "url": "https://github.com/stuartokin/Qday-Research",
-   "updated": "2026-12-21T13:27:54Z",
+   "updated": "2026-12-28T14:45:47Z",
    "lastBy": "script",
-   "lastMessage": "Weekly run 2026-12-21: 0 new signal(s), 30 held, clock not moved, £0.98; sources: 320 confirmed, 96 partial, 8 no quote ",
+   "lastMessage": "Weekly run 2026-12-28: 0 new signal(s), 14 held, clock not moved, £0.67; sources: 323 confirmed, 99 partial, 2 no quote ",
    "recent": {
     "you": 0,
-    "assistant": 24,
+    "assistant": 23,
     "agent": 0,
-    "script": 6,
+    "script": 7,
     "of": 30
    },
    "version": null,
@@ -30,12 +30,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC",
      "lastRun": {
-      "date": "2026-12-21T13:11:36Z",
+      "date": "2026-12-28T14:30:59Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/50808149102"
+      "url": "https://github.com/stuartokin/Qday-Research/actions/runs/52315813864"
      },
-     "lastWorked": "2026-12-21T13:11:36Z"
+     "lastWorked": "2026-12-28T14:30:59Z"
     }
    ],
    "state": "on"
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-28T09:53:31Z",
+   "updated": "2026-12-29T09:41:25Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-28, nightly)",
+   "lastMessage": "Refresh cyber data pack (2026-12-29, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-28T09:51:58Z",
+      "date": "2026-12-29T09:40:07Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/52270073676"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/52493192605"
      },
-     "lastWorked": "2026-12-28T09:51:58Z"
+     "lastWorked": "2026-12-29T09:40:07Z"
     }
    ],
    "state": "on"
@@ -79,9 +79,9 @@
   "ResearchGap": {
    "repo": "ResearchGap",
    "url": "https://github.com/stuartokin/ResearchGap",
-   "updated": "2026-12-23T12:55:02Z",
-   "lastBy": "agent",
-   "lastMessage": "Publish the AI-enhanced version",
+   "updated": "2026-12-28T14:59:05Z",
+   "lastBy": "script",
+   "lastMessage": "Build index.html from src",
    "recent": {
     "you": 5,
     "assistant": 2,
@@ -89,7 +89,7 @@
     "script": 8,
     "of": 30
    },
-   "version": "13.4 · data revision 44",
+   "version": "13.4 · data revision 45",
    "switch": {
     "local": false,
     "master": false
@@ -102,12 +102,12 @@
      "ai": true,
      "when": "Every Monday at 05:17 UTC (with a back-up slot later the same day, in case GitHub drops the first)",
      "lastRun": {
-      "date": "2026-12-21T19:27:04Z",
+      "date": "2026-12-28T20:19:24Z",
       "outcome": "skipped",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/50880478622"
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/52377639873"
      },
-     "lastWorked": "2026-12-21T13:04:35Z"
+     "lastWorked": "2026-12-28T14:25:24Z"
     },
     {
      "file": "deep-search.yml",
