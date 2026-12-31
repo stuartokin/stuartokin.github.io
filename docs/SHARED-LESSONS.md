@@ -654,3 +654,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 208. **A preview must not flatter.** Our picture tool had a special rule that made clouds see-through, so every check looked
      right while the real game drew a solid grey ball. Copy the real platform's rule, even when it
      makes the picture look wrong: that is the bug showing itself (StarlaneRoblox 0.447.2, 2026-12-31).
+209. **Read the rules back before opening a switch.** One switch held two features. The rules the owner had approved fitted
+     one of them and broke the other, so opening it as it stood would have gone past his yes. List what a switch
+     really lets in, compare it with the words he agreed to, and split it if they differ (StarlaneRoblox 0.449.0, 2026-12-31).
