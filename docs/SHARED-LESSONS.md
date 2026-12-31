@@ -647,3 +647,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 206. **A test that stops early can still say OK.** A new check hit an error half way and printed it, but nothing had
      failed by then, so the run said OK. End every test by checking that it reached its end, and look for errors in
      its output, not only for the word OK (StarlaneRoblox 0.447.0, 2026-12-31).
+207. **A stand-in that says yes to everything hides mistakes.** Our pretend Roblox accepted any request to load a file, so
+     every test passed while the real one refused the same request on every computer. When you fake an outside service
+     for tests, make it refuse what the real one refuses, and when a call "fails", search the maker's forum for that
+     exact call before blaming one person's connection (StarlaneRoblox 0.447.1, 2026-12-31).
