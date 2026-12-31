@@ -644,3 +644,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      run's annotations (`gh api repos/OWNER/REPO/check-runs/JOB_ID/annotations`). If it says an Actions budget is
      preventing further use, the code is fine: only Stuart can raise the budget, then re-run the failed job
      (StarlaneRoblox 0.445.0, 2026-12-31).
+206. **A test that stops early can still say OK.** A new check hit an error half way and printed it, but nothing had
+     failed by then, so the run said OK. End every test by checking that it reached its end, and look for errors in
+     its output, not only for the word OK (StarlaneRoblox 0.447.0, 2026-12-31).
