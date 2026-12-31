@@ -640,3 +640,7 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
 204. **A largest text size in pixels is a small size on a big screen.** Subtitles capped at 34 pixels were fine on a
      phone and half the usual size on a 2560-wide window. Size important words as a share of the screen's height, with
      a smallest size, and look at the biggest screen as well as the smallest (StarlaneRoblox 0.391.0, 2026-12-28).
+205. **A workflow that fails in two seconds with no steps and no log never started.** Read the reason from the check
+     run's annotations (`gh api repos/OWNER/REPO/check-runs/JOB_ID/annotations`). If it says an Actions budget is
+     preventing further use, the code is fine: only Stuart can raise the budget, then re-run the failed job
+     (StarlaneRoblox 0.445.0, 2026-12-31).
