@@ -651,3 +651,6 @@ another repo would benefit from. Newest at the bottom. Say which repo it came fr
      every test passed while the real one refused the same request on every computer. When you fake an outside service
      for tests, make it refuse what the real one refuses, and when a call "fails", search the maker's forum for that
      exact call before blaming one person's connection (StarlaneRoblox 0.447.1, 2026-12-31).
+208. **A preview must not flatter.** Our picture tool had a special rule that made clouds see-through, so every check looked
+     right while the real game drew a solid grey ball. Copy the real platform's rule, even when it
+     makes the picture look wrong: that is the bug showing itself (StarlaneRoblox 0.447.2, 2026-12-31).
