@@ -275,6 +275,13 @@ def repo_status(board, master_paused):
     return out
 
 
+def private_status(board, master_paused):
+    """A board whose repo is private ("private" in boards.json): nothing is read from it, as this file is public
+    and its commit messages are not. Only what boards.json already says."""
+    return {"repo": board["repo"], "private": True, "updated": board["fallback"] + "T00:00:00Z",
+            "switch": {"local": None, "master": master_paused}, "jobs": [], "state": "none"}
+
+
 def main():
     data = json.loads((ROOT / "tools" / "boards.json").read_text(encoding="utf-8"))
     master_file = ROOT / "automation.json"
@@ -285,11 +292,11 @@ def main():
     # hidden and restricted cards stay out of the public status file (their repos are private; commit messages could say too much)
     data["boards"] = [b for b in data["boards"] if not b.get("hidden") and not b.get("restricted")]
     for b in data["boards"]:
-        s = repo_status(b, bool(master))
+        s = private_status(b, bool(master)) if b.get("private") else repo_status(b, bool(master))
         if s is None:
             failed.append(b["repo"]); continue
         status["boards"][b["repo"]] = s
-    if failed and len(failed) == len(data["boards"]):
+    if failed and len(failed) == sum(1 for b in data["boards"] if not b.get("private")):
         print("status.json not written: could not reach GitHub.")
         sys.exit(1)
     out = ROOT / "status.json"

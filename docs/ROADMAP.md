@@ -29,6 +29,8 @@ Status as of version **2026-12-03a**. Move items between sections as they change
 - **Kill switch test:** set the master `automation.json` to `true`, check the next scheduled run
   in cyber-attack-earth logs "Paused by master switch", then set it back.
 
+- **Starlane Trader on Roblox card (2027-01-01):** when the game leaves beta or opens to under-16s, change its tag and
+  description (`tools/boards.json`).
 - **Articles still missing** for Quantum Observatory and Starlane Trader (Apollo's Maths Missions added 2026-11-19).
   Add when written (`"article"` in `tools/boards.json`).
 - **Confirm two article pairings** that were inferred, not confirmed:

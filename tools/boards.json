@@ -248,6 +248,26 @@
     },
     {
       "sec": "fun",
+      "repo": "StarlaneRoblox",
+      "private": true,
+      "url": "https://www.roblox.com/games/130542146168603",
+      "tag": "New · beta",
+      "title": "Starlane Trader on Roblox",
+      "media": "starlane-roblox",
+      "topic": "Games · space",
+      "go": "Play on Roblox",
+      "fallback": "2027-01-01",
+      "videos": [
+        {
+          "label": "Trailer",
+          "media": "starlane-roblox"
+        }
+      ],
+      "desc": "Fly, trade and explore a galaxy, solving puzzles along the way, on your own or with your family. Crew a ship together, walk round stations and cities, ride rollercoasters and step inside a full-size Space Shuttle. Free, nothing for sale. In beta for ages 16 and over; you need a Roblox account with its age check done.",
+      "about": "Starlane Trader rebuilt from scratch as a Roblox game. Fly your own ship between 160 star systems, trade, take on missions, race and hunt for lost treasures. Walk round your ship, busy stations and cities on the planets, be each other's crew, and make a home of your own. Maths, science and logic questions come at your own level, with every answer explained. Players help each other and can never harm one another. It plays on computer, phone, tablet and console. It's a beta, so some things are still being mended."
+    },
+    {
+      "sec": "fun",
       "repo": "Starlane",
       "title": "Starlane Trader",
       "media": "starlane-trader",

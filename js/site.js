@@ -41,7 +41,7 @@
     return new Date(c.commit.committer.date);
   };
   paint();
-  Promise.allSettled(cards.map(c => fetchOne(c.dataset.repo).then(d => (dates[c.dataset.repo] = d))))
+  Promise.allSettled(cards.filter(c => !('private' in c.dataset)).map(c => fetchOne(c.dataset.repo).then(d => (dates[c.dataset.repo] = d))))
     .then(() => { store.set(CACHE_KEY, JSON.stringify(cache)); paint(); });
 
   /* ---------- Automation status: the dot on each card and its panel ----------
@@ -117,7 +117,7 @@
     }
     h += `<h4>About this board</h4><dl class="statdlg__facts">`;
     if (s.updated) h += `<dt>Last updated</dt><dd>${day(s.updated)}</dd>`;
-    h += `<dt>Version</dt><dd>${s.version ? esc(s.version) : '<span class="statdlg__muted">Not numbered</span>'}</dd>`;
+    if (!s.private) h += `<dt>Version</dt><dd>${s.version ? esc(s.version) : '<span class="statdlg__muted">Not numbered</span>'}</dd>`;
     if (s.lastBy) h += `<dt>Last change by</dt><dd>${WHO[s.lastBy]}${s.lastMessage ? `<br><span class="statdlg__muted">“${esc(s.lastMessage)}”</span>` : ''}</dd>`;
     h += `</dl>`;
     const r = s.recent;
@@ -129,7 +129,7 @@
         + `<p class="statdlg__muted">Changes Stuart uploads himself count as his, even where an AI helped write them.</p>`;
     }
     const gh = s.url || `https://github.com/${OWNER}/${card.dataset.repo}`;
-    h += `<p class="statdlg__foot">Checked ${status && status.generated ? day(status.generated) : 'daily'}. <a href="${esc(gh)}${s.jobs && s.jobs.length ? '/actions' : ''}" target="_blank" rel="noopener">See it on GitHub ↗</a></p>`;
+    h += `<p class="statdlg__foot">Checked ${status && status.generated ? day(status.generated) : 'daily'}. ${s.private ? '' : `<a href="${esc(gh)}${s.jobs && s.jobs.length ? '/actions' : ''}" target="_blank" rel="noopener">See it on GitHub ↗</a>`}</p>`;
     return h;
   }
   const statDlg = document.getElementById('statDlg');

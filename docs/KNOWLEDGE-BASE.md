@@ -122,6 +122,8 @@ before first paint, so nothing flashes.
       "desc": "One or two sentences.",
       "note": "…",                          // optional: dashed amber callout on the card (no icon since
                                             //   2026-12-03b; not drawn on the 3D face, shown when enlarged)
+      "private": true,                      // optional: the repo is private. Nothing is read from it or linked to;
+                                            //   the card's date is "fallback", so change that by hand
       "about": "Long description …",        // optional: shown under the video in the player
       // NO "hidden": true here: boards.json is public. Hidden cards go in the HUB_HIDDEN_CARDS secret (§14d);
       // build.py and seal.py refuse a hidden card in this file.
@@ -139,7 +141,7 @@ Rules the build relies on:
 - The "Updated N days ago" label asks the GitHub API for the repo's latest commit
   (`/repos/stuartokin/<repo>/commits?per_page=1`), cached for an hour per visitor. Starlane and
   Apollo cards point at their own repos. Unauthenticated limit is 60 requests/hour per IP, which
-  11 boards + 1-hour cache stays well inside.
+  12 boards + 1-hour cache stays well inside.
 - Strip LinkedIn share-tracking (`?utm_source=…`) from article URLs.
 
 ## 5. Page anatomy
@@ -361,6 +363,7 @@ for a screen recording instead.
 | Zero-Day AI-Assisted Observatory | AI-vulnerability-research | studies | scripted recording | AI is finding zero-day bugs fast |
 | Apollo's Maths Missions | ApolloMaths | fun, "Play" | **What's new** (first): scripted, captioned Playwright recording of ApolloMaths 2.89 (`apollo-maths-new`, 57 s, silent: Year 1 picture question, SATs papers, times-tables check, GCSE in the senior look, light theme, Customise, closing “not yet tested — testers wanted” card; still and hover preview from it). **Trailer**: Stuart's square LinkedIn video (`apollo-maths.mp4`, 90 s, with sound). The recording script was a one-off in a session scratchpad: rebuild it the same way (four test children set up first, one page per scene, trimmed and joined with ffmpeg, then `tools/make_media.sh apollo-maths-new <file> all 25 33`) | I'm a terrible maths teacher, so I vibe-coded my son an 11+ app |
 | Starlane Trader | Starlane | fun, "Play", long "about" text | Stuart's trailer (`Starlane Trailer.mp4`) | — |
+| Starlane Trader on Roblox (links by `"url"` to its Roblox page) | StarlaneRoblox (private) | fun, "Play on Roblox", tag "New · beta" | silent 30 s launch trailer, still is the store picture of the ship | — |
 | Retro Arcade | RetroArcade | fun, "Play" | scripted Playwright recording of the RetroArcade site (home, search, carousel, Snake original vs AI, log), pause cut | — |
 
 Apollo's Maths Missions is Stuart's son's 11+ prep app; keep its card light-hearted and don't

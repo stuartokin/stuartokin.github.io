@@ -70,6 +70,8 @@ def card(b, boards, base, status=None):
     rattr = (f' data-signin="{e(rs["signin"])}"' if rs.get("signin") else f' data-keydb="{e(rs.get("keydb", ""))}"') if rs else ""
     about = f' data-about="{e(b["about"])}"' if b.get("about") else ""
     note = f'\n            <span class="note">{e(b["note"])}</span>' if b.get("note") else ""
+    # "private": the board's repo can't be seen by visitors, so the page never asks GitHub about it or links to it
+    priv = " data-private" if b.get("private") else ""
     agents = " data-agents" if b["sec"] == "live" and not b.get("tag") else ""
     # LinkedIn articles: "article" (one) or "articles" (newest first, each with a "label" such as "Dec article" and a
     # "short" such as "Dec" for small screens). More than one stack down the top right of the picture.
@@ -91,7 +93,7 @@ def card(b, boards, base, status=None):
         subj = urllib.parse.quote(f"Access to {b['title']}")
         req = (f'          <a class="request" href="mailto:{e(rs["email"])}?subject={subj}" '
                f'title="Ask Stuart for access to {title}">Request access</a>\n')
-    return f'''        <article class="{cls}" data-repo="{b['repo']}" data-section="{SEC_SHORT[b['sec']]}"{agents}{rattr}>
+    return f'''        <article class="{cls}" data-repo="{b['repo']}" data-section="{SEC_SHORT[b['sec']]}"{agents}{priv}{rattr}>
           <button class="media" type="button" data-title="{e(b['title'])}" data-videos='{e(vids)}'{about} aria-label="Watch the {e(b['title'])} demo">
             <img src="media/{b['media']}.jpg" alt="" loading="lazy" width="1280" height="720" />
             <video muted loop playsinline preload="none" data-src="media/{b['media']}-preview.mp4"></video>

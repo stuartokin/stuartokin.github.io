@@ -222,6 +222,12 @@ async function check(browser, URL, devName, dev) {
 
     // --- automation status dot in the tiles view ---
     const st = await page.evaluate(() => ({ dots: document.querySelectorAll('.card[data-repo] > .stat').length, states: [...document.querySelectorAll('.card[data-repo] > .stat')].map(b => b.dataset.state) }));
+    // A private repo's commit messages must never reach the public status file, nor the page link to it (1 Jan 2027)
+    for (const b of boards.filter(x => x.private)) {
+      const ps = (STATUS.boards || {})[b.repo] || {};
+      T(`${b.title}: nothing from its private repo`, ps.private === true && !ps.lastMessage && !ps.url && !ps.recent && !ps.version
+        && await page.$eval(`.card[data-repo="${b.repo}"]`, c => 'private' in c.dataset), JSON.stringify(ps));
+    }
     T('status dot on every card', st.dots === boards.length && st.states.every(s => ['on', 'paused', 'failed', 'none'].includes(s)), JSON.stringify(st));
     const expectState = Object.fromEntries(Object.entries(STATUS.boards || {}).map(([r, s]) => [r, s.state]));
     const shown = await page.$$eval('.card[data-repo]', cs => cs.map(c => [c.dataset.repo, c.querySelector('.stat').dataset.state]));

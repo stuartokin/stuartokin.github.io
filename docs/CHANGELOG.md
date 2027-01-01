@@ -2,6 +2,14 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2027-01-01a — Starlane Trader on Roblox
+- New card **Starlane Trader on Roblox** (Just for fun, badge "New · beta"), above the web game's card, linking to the
+  game's Roblox page, with its trailer. The web game's card is unchanged. 12 boards now.
+- `boards.json` takes `"private": true` for a board whose repo visitors can't see: `tools/status.py` reads nothing from it
+  (the status file is public, its commit messages are not), the page doesn't ask GitHub for its date, and its status panel
+  has no GitHub link or version. Its date is the card's `fallback`, changed by hand.
+- Rig: nothing from a private repo in `status.json`.
+
 ## 2026-12-11b — Privacy page: Intelligent Oversight alerts
 - `privacy.html` gains a short section on Intelligent Oversight alerts in the GB Energy Map: what is kept, that email is
   off unless chosen, sent by Resend (EU) from oversight@alerts.horizonqltd.com, the stop link, and that the send record
