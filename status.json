@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:43:41+00:00",
+ "generated": "2027-01-01T13:12:38+00:00",
  "master": {
   "paused": false
  },
@@ -43,9 +43,9 @@
   "cyber-attack-earth": {
    "repo": "cyber-attack-earth",
    "url": "https://github.com/stuartokin/cyber-attack-earth",
-   "updated": "2026-12-31T09:30:37Z",
+   "updated": "2027-01-01T09:51:52Z",
    "lastBy": "script",
-   "lastMessage": "Refresh cyber data pack (2026-12-31, nightly)",
+   "lastMessage": "Refresh cyber data pack (2027-01-01, nightly)",
    "recent": {
     "you": 0,
     "assistant": 0,
@@ -66,12 +66,12 @@
      "ai": false,
      "when": "Every day at 02:17 UTC; every Sunday at 03:47 UTC",
      "lastRun": {
-      "date": "2026-12-31T09:29:25Z",
+      "date": "2027-01-01T09:50:20Z",
       "outcome": "worked",
       "event": "schedule",
-      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/52939885028"
+      "url": "https://github.com/stuartokin/cyber-attack-earth/actions/runs/53121674708"
      },
-     "lastWorked": "2026-12-31T09:29:25Z"
+     "lastWorked": "2027-01-01T09:50:20Z"
     }
    ],
    "state": "on"
@@ -116,12 +116,11 @@
      "ai": true,
      "when": "On 1 January and 1 July at 04:41 UTC",
      "lastRun": {
-      "date": "2026-10-31T14:42:24Z",
-      "outcome": "worked",
-      "event": "workflow_dispatch",
-      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/41211369204"
-     },
-     "lastWorked": "2026-10-31T14:42:24Z"
+      "date": "2027-01-01T13:10:21Z",
+      "outcome": "running",
+      "event": "schedule",
+      "url": "https://github.com/stuartokin/ResearchGap/actions/runs/53143090124"
+     }
     },
     {
      "file": "ui-agent.yml",
@@ -227,13 +226,13 @@
   "ApolloMaths": {
    "repo": "ApolloMaths",
    "url": "https://github.com/stuartokin/ApolloMaths",
-   "updated": "2026-12-11T23:26:58Z",
-   "lastBy": "assistant",
-   "lastMessage": "2.92: game controller in the built-in arcade games and menus",
+   "updated": "2026-12-31T21:44:51Z",
+   "lastBy": "agent",
+   "lastMessage": "🤖 AI-maintained: exam watch update (#6)",
    "recent": {
-    "you": 1,
+    "you": 0,
     "assistant": 24,
-    "agent": 5,
+    "agent": 6,
     "script": 0,
     "of": 30
    },
@@ -250,15 +249,26 @@
      "ai": true,
      "when": "On the 1st of every month at 06:00 UTC; every Monday from June to November at 06:00 UTC; on 15 February and 15 March at 06:00 UTC",
      "lastRun": {
-      "date": "2026-12-02T00:56:44Z",
+      "date": "2026-12-31T21:42:59Z",
       "outcome": "worked",
-      "event": "schedule",
-      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/46783151158"
+      "event": "workflow_dispatch",
+      "url": "https://github.com/stuartokin/ApolloMaths/actions/runs/53043001406"
      },
-     "lastWorked": "2026-12-02T00:56:44Z"
+     "lastWorked": "2026-12-31T21:42:59Z"
     }
    ],
    "state": "on"
+  },
+  "StarlaneRoblox": {
+   "repo": "StarlaneRoblox",
+   "private": true,
+   "updated": "2027-01-01T00:00:00Z",
+   "switch": {
+    "local": null,
+    "master": false
+   },
+   "jobs": [],
+   "state": "none"
   },
   "Starlane": {
    "repo": "Starlane",
@@ -316,17 +326,6 @@
     }
    ],
    "state": "on"
-  },
-  "StarlaneRoblox": {
-   "repo": "StarlaneRoblox",
-   "private": true,
-   "updated": "2027-01-01T00:00:00Z",
-   "switch": {
-    "local": null,
-    "master": false
-   },
-   "jobs": [],
-   "state": "none"
   }
  }
 }
