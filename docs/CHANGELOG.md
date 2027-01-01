@@ -2,6 +2,9 @@
 
 Newest first. The version is in `tools/VERSION`, the ⓘ panel and the css/js URLs.
 
+## 2027-01-01b — Starlane Trader on Roblox: article
+- The card links Stuart's LinkedIn article, "My son had a get-rich-quick idea. I now run 160 space stations."
+
 ## 2027-01-01a — Starlane Trader on Roblox
 - New card **Starlane Trader on Roblox** (Just for fun, badge "New · beta"), above the web game's card, linking to the
   game's Roblox page, with its trailer. The web game's card is unchanged. 12 boards now.
